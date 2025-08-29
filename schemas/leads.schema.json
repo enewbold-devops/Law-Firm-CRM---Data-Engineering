@@ -1,0 +1,239 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "4ee53299-1752-4afb-a123-407b022c942a",
+  "title": "elfp_CaseLead",
+  "type": "object",
+  "properties": {
+    "createdby": {
+      "type": "Lookup"
+    },
+    "createdbyname": {
+      "type": "String"
+    },
+    "createdbyyominame": {
+      "type": "String"
+    },
+    "createdon": {
+      "type": "DateTime"
+    },
+    "createdonbehalfby": {
+      "type": "Lookup"
+    },
+    "createdonbehalfbyname": {
+      "type": "String"
+    },
+    "createdonbehalfbyyominame": {
+      "type": "String"
+    },
+    "elfp_accidentdate": {
+      "type": "DateTime"
+    },
+    "elfp_accidentinjury": {
+      "type": "String"
+    },
+    "elfp_accidentlocation": {
+      "type": "String"
+    },
+    "elfp_caseleadcasetype": {
+      "type": "Picklist"
+    },
+    "elfp_caseleadcasetypename": {
+      "type": "Virtual"
+    },
+    "elfp_caseleadcourttype": {
+      "type": "Picklist"
+    },
+    "elfp_caseleadcourttypename": {
+      "type": "Virtual"
+    },
+    "elfp_caseleadid": {
+      "type": "Uniqueidentifier"
+    },
+    "elfp_clientaddress": {
+      "type": "String"
+    },
+    "elfp_clientcity": {
+      "type": "String"
+    },
+    "elfp_clientcontacttype": {
+      "type": "Picklist"
+    },
+    "elfp_clientcontacttypename": {
+      "type": "Virtual"
+    },
+    "elfp_clientemail": {
+      "type": "String"
+    },
+    "elfp_clientfirstname": {
+      "type": "String"
+    },
+    "elfp_clientlastname": {
+      "type": "String"
+    },
+    "elfp_clientmiddlename": {
+      "type": "String"
+    },
+    "elfp_clientname": {
+      "type": "String"
+    },
+    "elfp_clientphone": {
+      "type": "String"
+    },
+    "elfp_clientpostalcode": {
+      "type": "String"
+    },
+    "elfp_clientreferraltype": {
+      "type": "Picklist"
+    },
+    "elfp_clientreferraltypename": {
+      "type": "Virtual"
+    },
+    "elfp_clientstate": {
+      "type": "String"
+    },
+    "elfp_dispatchby": {
+      "type": "String"
+    },
+    "elfp_dispatchdate": {
+      "type": "DateTime"
+    },
+    "elfp_dispatchmsgid": {
+      "type": "String"
+    },
+    "elfp_dispatchnote": {
+      "type": "String"
+    },
+    "elfp_hospitalortreatment": {
+      "type": "Boolean"
+    },
+    "elfp_hospitalortreatmentname": {
+      "type": "Virtual"
+    },
+    "elfp_hospitaltreatmentcare": {
+      "type": "String"
+    },
+    "elfp_islawfirmaccount": {
+      "type": "Boolean"
+    },
+    "elfp_islawfirmaccountname": {
+      "type": "Virtual"
+    },
+    "elfp_islawfirmcase": {
+      "type": "Boolean"
+    },
+    "elfp_islawfirmcasename": {
+      "type": "Virtual"
+    },
+    "elfp_lawenforcementbadgeid": {
+      "type": "String"
+    },
+    "elfp_lawenforcementname": {
+      "type": "String"
+    },
+    "elfp_lawenforcementreportnumber": {
+      "type": "String"
+    },
+    "elfp_lawfirmaccount": {
+      "type": "Customer"
+    },
+    "elfp_lawfirmaccountidtype": {
+      "type": "EntityName"
+    },
+    "elfp_lawfirmaccountname": {
+      "type": "String"
+    },
+    "elfp_lawfirmaccountyominame": {
+      "type": "String"
+    },
+    "elfp_personalinjurytype": {
+      "type": "Picklist"
+    },
+    "elfp_personalinjurytypename": {
+      "type": "Virtual"
+    },
+    "elfp_qtycasewitnesses": {
+      "type": "Integer"
+    },
+    "elfp_qtymedicalproviders": {
+      "type": "Integer"
+    },
+    "elfp_qtypartyadults": {
+      "type": "Integer"
+    },
+    "elfp_qtypartyminors": {
+      "type": "Integer"
+    },
+    "importsequencenumber": {
+      "type": "Integer"
+    },
+    "modifiedby": {
+      "type": "Lookup"
+    },
+    "modifiedbyname": {
+      "type": "String"
+    },
+    "modifiedbyyominame": {
+      "type": "String"
+    },
+    "modifiedon": {
+      "type": "DateTime"
+    },
+    "modifiedonbehalfby": {
+      "type": "Lookup"
+    },
+    "modifiedonbehalfbyname": {
+      "type": "String"
+    },
+    "modifiedonbehalfbyyominame": {
+      "type": "String"
+    },
+    "overriddencreatedon": {
+      "type": "DateTime"
+    },
+    "ownerid": {
+      "type": "Owner"
+    },
+    "owneridname": {
+      "type": "String"
+    },
+    "owneridtype": {
+      "type": "EntityName"
+    },
+    "owneridyominame": {
+      "type": "String"
+    },
+    "owningbusinessunit": {
+      "type": "Lookup"
+    },
+    "owningbusinessunitname": {
+      "type": "String"
+    },
+    "owningteam": {
+      "type": "Lookup"
+    },
+    "owninguser": {
+      "type": "Lookup"
+    },
+    "statecode": {
+      "type": "State"
+    },
+    "statecodename": {
+      "type": "Virtual"
+    },
+    "statuscode": {
+      "type": "Status"
+    },
+    "statuscodename": {
+      "type": "Virtual"
+    },
+    "timezoneruleversionnumber": {
+      "type": "Integer"
+    },
+    "utcconversiontimezonecode": {
+      "type": "Integer"
+    },
+    "versionnumber": {
+      "type": "BigInt"
+    }
+  }
+}

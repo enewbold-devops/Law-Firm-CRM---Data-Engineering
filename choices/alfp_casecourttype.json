@@ -1,0 +1,18 @@
+[
+    {
+        "Label": "CV - Civil",
+        "Value": 708650000
+    },
+    {
+        "Label": "FEL - Felony",
+        "Value": 708650001
+    },
+    {
+        "Label": "TM - Traffic or Misdemeanor",
+        "Value": 708650002
+    },
+    {
+        "Label": "FAM - Family",
+        "Value": 708650003
+    }
+]

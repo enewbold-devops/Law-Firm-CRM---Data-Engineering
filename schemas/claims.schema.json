@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "387f3161-b6e9-ef11-a731-00224804c88f",
+  "title": "elfp_LawFirmClaim",
+  "type": "object",
+  "properties": {
+    "createdby": {
+      "type": "Lookup"
+    },
+    "createdbyname": {
+      "type": "String"
+    },
+    "createdbyyominame": {
+      "type": "String"
+    },
+    "createdon": {
+      "type": "DateTime"
+    },
+    "createdonbehalfby": {
+      "type": "Lookup"
+    },
+    "createdonbehalfbyname": {
+      "type": "String"
+    },
+    "createdonbehalfbyyominame": {
+      "type": "String"
+    },
+    "elfp_claimamount": {
+      "type": "Money"
+    },
+    "elfp_claimamount_base": {
+      "type": "Money"
+    },
+    "elfp_claimlorready": {
+      "type": "Boolean"
+    },
+    "elfp_claimlorreadyname": {
+      "type": "Virtual"
+    },
+    "elfp_claimlorsent": {
+      "type": "Boolean"
+    },
+    "elfp_claimlorsentname": {
+      "type": "Virtual"
+    },
+    "elfp_claimnumber": {
+      "type": "String"
+    },
+    "elfp_claimstatus": {
+      "type": "Picklist"
+    },
+    "elfp_claimstatusname": {
+      "type": "Virtual"
+    },
+    "elfp_fileddate": {
+      "type": "DateTime"
+    },
+    "elfp_insuranceprovider": {
+      "type": "Lookup"
+    },
+    "elfp_insuranceprovidername": {
+      "type": "String"
+    },
+    "elfp_insuranceprovideryominame": {
+      "type": "String"
+    },
+    "elfp_lawfirmcase": {
+      "type": "Lookup"
+    },
+    "elfp_lawfirmcasename": {
+      "type": "String"
+    },
+    "elfp_lawfirmcasetype": {
+      "type": "Picklist"
+    },
+    "elfp_lawfirmcasetypename": {
+      "type": "Virtual"
+    },
+    "elfp_lawfirmclaimid": {
+      "type": "Uniqueidentifier"
+    },
+    "elfp_lossdate": {
+      "type": "DateTime"
+    },
+    "elfp_payerclaimnumber": {
+      "type": "String"
+    },
+    "elfp_policynumber": {
+      "type": "String"
+    },
+    "elfp_settledamount": {
+      "type": "Money"
+    },
+    "elfp_settledamount_base": {
+      "type": "Money"
+    },
+    "exchangerate": {
+      "type": "Decimal"
+    },
+    "importsequencenumber": {
+      "type": "Integer"
+    },
+    "modifiedby": {
+      "type": "Lookup"
+    },
+    "modifiedbyname": {
+      "type": "String"
+    },
+    "modifiedbyyominame": {
+      "type": "String"
+    },
+    "modifiedon": {
+      "type": "DateTime"
+    },
+    "modifiedonbehalfby": {
+      "type": "Lookup"
+    },
+    "modifiedonbehalfbyname": {
+      "type": "String"
+    },
+    "modifiedonbehalfbyyominame": {
+      "type": "String"
+    },
+    "overriddencreatedon": {
+      "type": "DateTime"
+    },
+    "ownerid": {
+      "type": "Owner"
+    },
+    "owneridname": {
+      "type": "String"
+    },
+    "owneridtype": {
+      "type": "EntityName"
+    },
+    "owneridyominame": {
+      "type": "String"
+    },
+    "owningbusinessunit": {
+      "type": "Lookup"
+    },
+    "owningbusinessunitname": {
+      "type": "String"
+    },
+    "owningteam": {
+      "type": "Lookup"
+    },
+    "owninguser": {
+      "type": "Lookup"
+    },
+    "processid": {
+      "type": "Uniqueidentifier"
+    },
+    "stageid": {
+      "type": "Uniqueidentifier"
+    },
+    "statecode": {
+      "type": "State"
+    },
+    "statecodename": {
+      "type": "Virtual"
+    },
+    "statuscode": {
+      "type": "Status"
+    },
+    "statuscodename": {
+      "type": "Virtual"
+    },
+    "timezoneruleversionnumber": {
+      "type": "Integer"
+    },
+    "transactioncurrencyid": {
+      "type": "Lookup"
+    },
+    "transactioncurrencyidname": {
+      "type": "String"
+    },
+    "traversedpath": {
+      "type": "String"
+    },
+    "utcconversiontimezonecode": {
+      "type": "Integer"
+    },
+    "versionnumber": {
+      "type": "BigInt"
+    }
+  }
+}

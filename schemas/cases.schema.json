@@ -1,0 +1,236 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "20257c2e-54b1-4596-9232-6ad3c849332c",
+  "title": "elfp_LawFirmCase",
+  "type": "object",
+  "properties": {
+    "createdby": {
+      "type": "Lookup"
+    },
+    "createdbyname": {
+      "type": "String"
+    },
+    "createdbyyominame": {
+      "type": "String"
+    },
+    "createdon": {
+      "type": "DateTime"
+    },
+    "createdonbehalfby": {
+      "type": "Lookup"
+    },
+    "createdonbehalfbyname": {
+      "type": "String"
+    },
+    "createdonbehalfbyyominame": {
+      "type": "String"
+    },
+    "elfp_attorney": {
+      "type": "Lookup"
+    },
+    "elfp_attorneyname": {
+      "type": "String"
+    },
+    "elfp_attorneyyominame": {
+      "type": "String"
+    },
+    "elfp_caseclient": {
+      "type": "Customer"
+    },
+    "elfp_caseclientidtype": {
+      "type": "EntityName"
+    },
+    "elfp_caseclientname": {
+      "type": "String"
+    },
+    "elfp_caseclientyominame": {
+      "type": "String"
+    },
+    "elfp_casenumber": {
+      "type": "String"
+    },
+    "elfp_casestatus": {
+      "type": "Picklist"
+    },
+    "elfp_casestatusname": {
+      "type": "Virtual"
+    },
+    "elfp_casesummery": {
+      "type": "String"
+    },
+    "elfp_casetype": {
+      "type": "Picklist"
+    },
+    "elfp_casetypedescription": {
+      "type": "String"
+    },
+    "elfp_casetypename": {
+      "type": "Virtual"
+    },
+    "elfp_client": {
+      "type": "Lookup"
+    },
+    "elfp_clientname": {
+      "type": "String"
+    },
+    "elfp_clientyominame": {
+      "type": "String"
+    },
+    "elfp_county": {
+      "type": "String"
+    },
+    "elfp_courtjudge": {
+      "type": "Lookup"
+    },
+    "elfp_courtjudgename": {
+      "type": "String"
+    },
+    "elfp_courtjudgeyominame": {
+      "type": "String"
+    },
+    "elfp_courttype": {
+      "type": "Picklist"
+    },
+    "elfp_courttypename": {
+      "type": "Virtual"
+    },
+    "elfp_dispositiondate": {
+      "type": "DateTime"
+    },
+    "elfp_district": {
+      "type": "String"
+    },
+    "elfp_fileddate": {
+      "type": "DateTime"
+    },
+    "elfp_fileretaineragreement": {
+      "type": "File"
+    },
+    "elfp_fileretaineragreement_name": {
+      "type": "String"
+    },
+    "elfp_ischildcase": {
+      "type": "Boolean"
+    },
+    "elfp_ischildcasename": {
+      "type": "Virtual"
+    },
+    "elfp_isparentcase": {
+      "type": "Boolean"
+    },
+    "elfp_isparentcasename": {
+      "type": "Virtual"
+    },
+    "elfp_judge": {
+      "type": "String"
+    },
+    "elfp_lawfirmcaseid": {
+      "type": "Uniqueidentifier"
+    },
+    "elfp_personalinjurytype": {
+      "type": "Picklist"
+    },
+    "elfp_personalinjurytypename": {
+      "type": "Virtual"
+    },
+    "elfp_relatedcasenumber": {
+      "type": "Lookup"
+    },
+    "elfp_relatedcasenumbername": {
+      "type": "String"
+    },
+    "elfp_sentretainer": {
+      "type": "Boolean"
+    },
+    "elfp_sentretainername": {
+      "type": "Virtual"
+    },
+    "elfp_signedretainer": {
+      "type": "Boolean"
+    },
+    "elfp_signedretainername": {
+      "type": "Virtual"
+    },
+    "importsequencenumber": {
+      "type": "Integer"
+    },
+    "modifiedby": {
+      "type": "Lookup"
+    },
+    "modifiedbyname": {
+      "type": "String"
+    },
+    "modifiedbyyominame": {
+      "type": "String"
+    },
+    "modifiedon": {
+      "type": "DateTime"
+    },
+    "modifiedonbehalfby": {
+      "type": "Lookup"
+    },
+    "modifiedonbehalfbyname": {
+      "type": "String"
+    },
+    "modifiedonbehalfbyyominame": {
+      "type": "String"
+    },
+    "overriddencreatedon": {
+      "type": "DateTime"
+    },
+    "ownerid": {
+      "type": "Owner"
+    },
+    "owneridname": {
+      "type": "String"
+    },
+    "owneridtype": {
+      "type": "EntityName"
+    },
+    "owneridyominame": {
+      "type": "String"
+    },
+    "owningbusinessunit": {
+      "type": "Lookup"
+    },
+    "owningbusinessunitname": {
+      "type": "String"
+    },
+    "owningteam": {
+      "type": "Lookup"
+    },
+    "owninguser": {
+      "type": "Lookup"
+    },
+    "processid": {
+      "type": "Uniqueidentifier"
+    },
+    "stageid": {
+      "type": "Uniqueidentifier"
+    },
+    "statecode": {
+      "type": "State"
+    },
+    "statecodename": {
+      "type": "Virtual"
+    },
+    "statuscode": {
+      "type": "Status"
+    },
+    "statuscodename": {
+      "type": "Virtual"
+    },
+    "timezoneruleversionnumber": {
+      "type": "Integer"
+    },
+    "traversedpath": {
+      "type": "String"
+    },
+    "utcconversiontimezonecode": {
+      "type": "Integer"
+    },
+    "versionnumber": {
+      "type": "BigInt"
+    }
+  }
+}

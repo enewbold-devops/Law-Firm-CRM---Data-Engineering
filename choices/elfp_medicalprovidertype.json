@@ -1,0 +1,38 @@
+[
+  {
+    "Label":"Hospital or Clinic",
+    "Value":708650000
+  },
+  {
+    "Label":"Workers Comp",
+    "Value":708650001
+  },
+  {
+    "Label":"Medicare",
+    "Value":708650002
+  },
+  {
+    "Label":"Billing",
+    "Value":708650003
+  },
+  {
+    "Label":"Physical Therapy",
+    "Value":708650004
+  },
+  {
+    "Label":"Primary Care",
+    "Value":708650005
+  },
+  {
+    "Label":"Specialist",
+    "Value":708650006
+  },
+  {
+    "Label":"Supervisor Physician",
+    "Value":708650007
+  },
+  {
+    "Label":"Ordering Physician",
+    "Value":708650008
+  }
+]

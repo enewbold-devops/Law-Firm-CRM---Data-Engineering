@@ -1,0 +1,42 @@
+[
+  {
+    "Label":"Client",
+    "Value":708650000,
+    "Unnamed: 2":null
+  },
+  {
+    "Label":"Court or Clerk of Court",
+    "Value":708650001,
+    "Unnamed: 2":null
+  },
+  {
+    "Label":"Medical Provider",
+    "Value":708650002,
+    "Unnamed: 2":null
+  },
+  {
+    "Label":"Litigating Partner",
+    "Value":708650003,
+    "Unnamed: 2":null
+  },
+  {
+    "Label":"Case",
+    "Value":708650004,
+    "Unnamed: 2":null
+  },
+  {
+    "Label":"3rd Party Servicer",
+    "Value":708650005,
+    "Unnamed: 2":null
+  },
+  {
+    "Label":"Attorney",
+    "Value":708650006,
+    "Unnamed: 2":null
+  },
+  {
+    "Label":"Payer",
+    "Value":708650007,
+    "Unnamed: 2":":"
+  }
+]

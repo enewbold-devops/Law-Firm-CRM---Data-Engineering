@@ -1,0 +1,122 @@
+{
+  "$schema": "https://org0c226f6d.crm.dynamics.com/api/data/v9.2/$metadata#EntityDefinitions(Attributes,Attributes())/$entity",
+  "$id": "66cddce8-32c6-ed11-b597-000d3a3546e6",
+  "title": "elfp_CaseFormGuide",
+  "type": "object",
+  "properties": {
+    "createdby": {
+      "type": "Lookup"
+    },
+    "createdbyname": {
+      "type": "String"
+    },
+    "createdbyyominame": {
+      "type": "String"
+    },
+    "createdon": {
+      "type": "DateTime"
+    },
+    "createdonbehalfby": {
+      "type": "Lookup"
+    },
+    "createdonbehalfbyname": {
+      "type": "String"
+    },
+    "createdonbehalfbyyominame": {
+      "type": "String"
+    },
+    "elfp_caseformguideid": {
+      "type": "Uniqueidentifier"
+    },
+    "elfp_caseformname": {
+      "type": "String"
+    },
+    "elfp_caseformtype": {
+      "type": "Picklist"
+    },
+    "elfp_caseformtypename": {
+      "type": "Virtual"
+    },
+    "elfp_courtcasetype": {
+      "type": "Picklist"
+    },
+    "elfp_courtcasetypename": {
+      "type": "Virtual"
+    },
+    "elfp_efiledescription": {
+      "type": "Memo"
+    },
+    "elfp_efileorder": {
+      "type": "Picklist"
+    },
+    "elfp_efileordername": {
+      "type": "Virtual"
+    },
+    "elfp_efiletrialphase": {
+      "type": "Picklist"
+    },
+    "elfp_efiletrialphasename": {
+      "type": "Virtual"
+    },
+    "elfp_lawfirmcasetype": {
+      "type": "Picklist"
+    },
+    "elfp_lawfirmcasetypename": {
+      "type": "Virtual"
+    },
+    "importsequencenumber": {
+      "type": "Integer"
+    },
+    "modifiedby": {
+      "type": "Lookup"
+    },
+    "modifiedbyname": {
+      "type": "String"
+    },
+    "modifiedbyyominame": {
+      "type": "String"
+    },
+    "modifiedon": {
+      "type": "DateTime"
+    },
+    "modifiedonbehalfby": {
+      "type": "Lookup"
+    },
+    "modifiedonbehalfbyname": {
+      "type": "String"
+    },
+    "modifiedonbehalfbyyominame": {
+      "type": "String"
+    },
+    "organizationid": {
+      "type": "Lookup"
+    },
+    "organizationidname": {
+      "type": "String"
+    },
+    "overriddencreatedon": {
+      "type": "DateTime"
+    },
+    "statecode": {
+      "type": "State"
+    },
+    "statecodename": {
+      "type": "Virtual"
+    },
+    "statuscode": {
+      "type": "Status"
+    },
+    "statuscodename": {
+      "type": "Virtual"
+    },
+    "timezoneruleversionnumber": {
+      "type": "Integer"
+    },
+    "utcconversiontimezonecode": {
+      "type": "Integer"
+    },
+    "versionnumber": {
+      "type": "BigInt"
+    }
+  }
+}

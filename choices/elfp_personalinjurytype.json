@@ -1,0 +1,42 @@
+[
+  {
+    "Label":"Motor Vehicle Accident",
+    "Value":708650000
+  },
+  {
+    "Label":"Slip or Fall",
+    "Value":708650001
+  },
+  {
+    "Label":"Medical Malpractice",
+    "Value":708650002
+  },
+  {
+    "Label":"Workplace Accident",
+    "Value":708650003
+  },
+  {
+    "Label":"Product Liability",
+    "Value":708650004
+  },
+  {
+    "Label":"Wrongful Death",
+    "Value":708650005
+  },
+  {
+    "Label":"Assault and Battery",
+    "Value":708650006
+  },
+  {
+    "Label":"Animal Attack",
+    "Value":708650007
+  },
+  {
+    "Label":"Abuse or Neglect",
+    "Value":708650008
+  },
+  {
+    "Label":"Catastrophic Injuries",
+    "Value":708650009
+  }
+]

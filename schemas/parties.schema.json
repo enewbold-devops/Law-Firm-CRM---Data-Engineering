@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "e416e481-b4e1-4852-8310-15c6e5c5195f",
+  "title": "elfp_CaseParty",
+  "type": "object",
+  "properties": {
+    "createdby": {
+      "type": "Lookup"
+    },
+    "createdbyname": {
+      "type": "String"
+    },
+    "createdbyyominame": {
+      "type": "String"
+    },
+    "createdon": {
+      "type": "DateTime"
+    },
+    "createdonbehalfby": {
+      "type": "Lookup"
+    },
+    "createdonbehalfbyname": {
+      "type": "String"
+    },
+    "createdonbehalfbyyominame": {
+      "type": "String"
+    },
+    "elfp_address": {
+      "type": "String"
+    },
+    "elfp_casenumber": {
+      "type": "Lookup"
+    },
+    "elfp_casenumbername": {
+      "type": "String"
+    },
+    "elfp_casepartyid": {
+      "type": "Uniqueidentifier"
+    },
+    "elfp_dateofbirth": {
+      "type": "DateTime"
+    },
+    "elfp_eyes": {
+      "type": "String"
+    },
+    "elfp_firstname": {
+      "type": "String"
+    },
+    "elfp_hair": {
+      "type": "String"
+    },
+    "elfp_height": {
+      "type": "Decimal"
+    },
+    "elfp_language": {
+      "type": "Picklist"
+    },
+    "elfp_languagename": {
+      "type": "Virtual"
+    },
+    "elfp_lastname": {
+      "type": "String"
+    },
+    "elfp_middlename": {
+      "type": "String"
+    },
+    "elfp_name": {
+      "type": "String"
+    },
+    "elfp_partycontact": {
+      "type": "Lookup"
+    },
+    "elfp_partycontactname": {
+      "type": "String"
+    },
+    "elfp_partycontacttype": {
+      "type": "Picklist"
+    },
+    "elfp_partycontacttypename": {
+      "type": "Virtual"
+    },
+    "elfp_partycontactyominame": {
+      "type": "String"
+    },
+    "elfp_race": {
+      "type": "String"
+    },
+    "elfp_ssnortin": {
+      "type": "String"
+    },
+    "elfp_weight": {
+      "type": "Decimal"
+    },
+    "importsequencenumber": {
+      "type": "Integer"
+    },
+    "modifiedby": {
+      "type": "Lookup"
+    },
+    "modifiedbyname": {
+      "type": "String"
+    },
+    "modifiedbyyominame": {
+      "type": "String"
+    },
+    "modifiedon": {
+      "type": "DateTime"
+    },
+    "modifiedonbehalfby": {
+      "type": "Lookup"
+    },
+    "modifiedonbehalfbyname": {
+      "type": "String"
+    },
+    "modifiedonbehalfbyyominame": {
+      "type": "String"
+    },
+    "overriddencreatedon": {
+      "type": "DateTime"
+    },
+    "ownerid": {
+      "type": "Owner"
+    },
+    "owneridname": {
+      "type": "String"
+    },
+    "owneridtype": {
+      "type": "EntityName"
+    },
+    "owneridyominame": {
+      "type": "String"
+    },
+    "owningbusinessunit": {
+      "type": "Lookup"
+    },
+    "owningbusinessunitname": {
+      "type": "String"
+    },
+    "owningteam": {
+      "type": "Lookup"
+    },
+    "owninguser": {
+      "type": "Lookup"
+    },
+    "statecode": {
+      "type": "State"
+    },
+    "statecodename": {
+      "type": "Virtual"
+    },
+    "statuscode": {
+      "type": "Status"
+    },
+    "statuscodename": {
+      "type": "Virtual"
+    },
+    "timezoneruleversionnumber": {
+      "type": "Integer"
+    },
+    "utcconversiontimezonecode": {
+      "type": "Integer"
+    },
+    "versionnumber": {
+      "type": "BigInt"
+    }
+  }
+}

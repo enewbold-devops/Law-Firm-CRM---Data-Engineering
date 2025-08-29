@@ -1,0 +1,344 @@
+{
+  "$schema": "https://org0c226f6d.crm.dynamics.com/api/data/v9.2/$metadata#EntityDefinitions(Attributes,Attributes())/$entity",
+  "$id": "b1f726a6-60a8-42d1-8a30-3ae2e843d1ba",
+  "title": "elfp_CaseEventAction",
+  "type": "object",
+  "properties": {
+    "activityadditionalparams": {
+      "type": "Memo"
+    },
+    "activityid": {
+      "type": "Uniqueidentifier"
+    },
+    "activitytypecode": {
+      "type": "EntityName"
+    },
+    "activitytypecodename": {
+      "type": "Virtual"
+    },
+    "actualdurationminutes": {
+      "type": "Integer"
+    },
+    "actualend": {
+      "type": "DateTime"
+    },
+    "actualstart": {
+      "type": "DateTime"
+    },
+    "bcc": {
+      "type": "PartyList"
+    },
+    "cc": {
+      "type": "PartyList"
+    },
+    "community": {
+      "type": "Picklist"
+    },
+    "communityname": {
+      "type": "Virtual"
+    },
+    "createdby": {
+      "type": "Lookup"
+    },
+    "createdbyname": {
+      "type": "String"
+    },
+    "createdbyyominame": {
+      "type": "String"
+    },
+    "createdon": {
+      "type": "DateTime"
+    },
+    "createdonbehalfby": {
+      "type": "Lookup"
+    },
+    "createdonbehalfbyname": {
+      "type": "String"
+    },
+    "createdonbehalfbyyominame": {
+      "type": "String"
+    },
+    "customers": {
+      "type": "PartyList"
+    },
+    "deliverylastattemptedon": {
+      "type": "DateTime"
+    },
+    "deliveryprioritycode": {
+      "type": "Picklist"
+    },
+    "deliveryprioritycodename": {
+      "type": "Virtual"
+    },
+    "description": {
+      "type": "Memo"
+    },
+    "elfp_caseeventtype": {
+      "type": "Picklist"
+    },
+    "elfp_caseeventtypename": {
+      "type": "Virtual"
+    },
+    "elfp_caseeventupload": {
+      "type": "File"
+    },
+    "elfp_caseeventupload_name": {
+      "type": "String"
+    },
+    "elfp_casenumber": {
+      "type": "String"
+    },
+    "elfp_casestatus": {
+      "type": "Picklist"
+    },
+    "elfp_casestatusname": {
+      "type": "Virtual"
+    },
+    "elfp_claimeventtype": {
+      "type": "Picklist"
+    },
+    "elfp_claimeventtypename": {
+      "type": "Virtual"
+    },
+    "elfp_claimeventupload": {
+      "type": "File"
+    },
+    "elfp_claimeventupload_name": {
+      "type": "String"
+    },
+    "elfp_claimnumber": {
+      "type": "String"
+    },
+    "elfp_iscaseactivity": {
+      "type": "Boolean"
+    },
+    "elfp_iscaseactivityname": {
+      "type": "Virtual"
+    },
+    "elfp_isclaimactivity": {
+      "type": "Boolean"
+    },
+    "elfp_isclaimactivityname": {
+      "type": "Virtual"
+    },
+    "exchangeitemid": {
+      "type": "String"
+    },
+    "exchangerate": {
+      "type": "Decimal"
+    },
+    "exchangeweblink": {
+      "type": "String"
+    },
+    "from": {
+      "type": "PartyList"
+    },
+    "importsequencenumber": {
+      "type": "Integer"
+    },
+    "instancetypecode": {
+      "type": "Picklist"
+    },
+    "instancetypecodename": {
+      "type": "Virtual"
+    },
+    "isbilled": {
+      "type": "Boolean"
+    },
+    "isbilledname": {
+      "type": "Virtual"
+    },
+    "ismapiprivate": {
+      "type": "Boolean"
+    },
+    "ismapiprivatename": {
+      "type": "Virtual"
+    },
+    "isregularactivity": {
+      "type": "Boolean"
+    },
+    "isregularactivityname": {
+      "type": "Virtual"
+    },
+    "isworkflowcreated": {
+      "type": "Boolean"
+    },
+    "isworkflowcreatedname": {
+      "type": "Virtual"
+    },
+    "lastonholdtime": {
+      "type": "DateTime"
+    },
+    "leftvoicemail": {
+      "type": "Boolean"
+    },
+    "leftvoicemailname": {
+      "type": "Virtual"
+    },
+    "modifiedby": {
+      "type": "Lookup"
+    },
+    "modifiedbyname": {
+      "type": "String"
+    },
+    "modifiedbyyominame": {
+      "type": "String"
+    },
+    "modifiedon": {
+      "type": "DateTime"
+    },
+    "modifiedonbehalfby": {
+      "type": "Lookup"
+    },
+    "modifiedonbehalfbyname": {
+      "type": "String"
+    },
+    "modifiedonbehalfbyyominame": {
+      "type": "String"
+    },
+    "onholdtime": {
+      "type": "Integer"
+    },
+    "optionalattendees": {
+      "type": "PartyList"
+    },
+    "organizer": {
+      "type": "PartyList"
+    },
+    "overriddencreatedon": {
+      "type": "DateTime"
+    },
+    "ownerid": {
+      "type": "Owner"
+    },
+    "owneridname": {
+      "type": "String"
+    },
+    "owneridtype": {
+      "type": "EntityName"
+    },
+    "owneridyominame": {
+      "type": "String"
+    },
+    "owningbusinessunit": {
+      "type": "Lookup"
+    },
+    "owningbusinessunitname": {
+      "type": "String"
+    },
+    "owningteam": {
+      "type": "Lookup"
+    },
+    "owninguser": {
+      "type": "Lookup"
+    },
+    "partners": {
+      "type": "PartyList"
+    },
+    "postponeactivityprocessinguntil": {
+      "type": "DateTime"
+    },
+    "prioritycode": {
+      "type": "Picklist"
+    },
+    "prioritycodename": {
+      "type": "Virtual"
+    },
+    "processid": {
+      "type": "Uniqueidentifier"
+    },
+    "regardingobjectid": {
+      "type": "Lookup"
+    },
+    "regardingobjectidname": {
+      "type": "String"
+    },
+    "regardingobjectidyominame": {
+      "type": "String"
+    },
+    "regardingobjecttypecode": {
+      "type": "EntityName"
+    },
+    "requiredattendees": {
+      "type": "PartyList"
+    },
+    "resources": {
+      "type": "PartyList"
+    },
+    "scheduleddurationminutes": {
+      "type": "Integer"
+    },
+    "scheduledend": {
+      "type": "DateTime"
+    },
+    "scheduledstart": {
+      "type": "DateTime"
+    },
+    "sendermailboxid": {
+      "type": "Lookup"
+    },
+    "sendermailboxidname": {
+      "type": "String"
+    },
+    "senton": {
+      "type": "DateTime"
+    },
+    "seriesid": {
+      "type": "Uniqueidentifier"
+    },
+    "slaid": {
+      "type": "Lookup"
+    },
+    "slainvokedid": {
+      "type": "Lookup"
+    },
+    "slainvokedidname": {
+      "type": "String"
+    },
+    "slaname": {
+      "type": "String"
+    },
+    "sortdate": {
+      "type": "DateTime"
+    },
+    "stageid": {
+      "type": "Uniqueidentifier"
+    },
+    "statecode": {
+      "type": "State"
+    },
+    "statecodename": {
+      "type": "Virtual"
+    },
+    "statuscode": {
+      "type": "Status"
+    },
+    "statuscodename": {
+      "type": "Virtual"
+    },
+    "subject": {
+      "type": "String"
+    },
+    "timezoneruleversionnumber": {
+      "type": "Integer"
+    },
+    "to": {
+      "type": "PartyList"
+    },
+    "transactioncurrencyid": {
+      "type": "Lookup"
+    },
+    "transactioncurrencyidname": {
+      "type": "String"
+    },
+    "traversedpath": {
+      "type": "String"
+    },
+    "utcconversiontimezonecode": {
+      "type": "Integer"
+    },
+    "versionnumber": {
+      "type": "BigInt"
+    }
+  }
+}

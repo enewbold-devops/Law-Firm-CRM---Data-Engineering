@@ -1,0 +1,965 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "608861bc-50a4-4c5f-a02c-21fe1943e2cf",
+  "title": "Contact",
+  "type": "object",
+  "properties": {
+    "accountid": {
+      "type": "Lookup"
+    },
+    "accountidname": {
+      "type": "String"
+    },
+    "accountidyominame": {
+      "type": "String"
+    },
+    "accountrolecode": {
+      "type": "Picklist"
+    },
+    "accountrolecodename": {
+      "type": "Virtual"
+    },
+    "address1_addressid": {
+      "type": "Uniqueidentifier"
+    },
+    "address1_addresstypecode": {
+      "type": "Picklist"
+    },
+    "address1_addresstypecodename": {
+      "type": "Virtual"
+    },
+    "address1_city": {
+      "type": "String"
+    },
+    "address1_composite": {
+      "type": "Memo"
+    },
+    "address1_country": {
+      "type": "String"
+    },
+    "address1_county": {
+      "type": "String"
+    },
+    "address1_fax": {
+      "type": "String"
+    },
+    "address1_freighttermscode": {
+      "type": "Picklist"
+    },
+    "address1_freighttermscodename": {
+      "type": "Virtual"
+    },
+    "address1_latitude": {
+      "type": "Double"
+    },
+    "address1_line1": {
+      "type": "String"
+    },
+    "address1_line2": {
+      "type": "String"
+    },
+    "address1_line3": {
+      "type": "String"
+    },
+    "address1_longitude": {
+      "type": "Double"
+    },
+    "address1_name": {
+      "type": "String"
+    },
+    "address1_postalcode": {
+      "type": "String"
+    },
+    "address1_postofficebox": {
+      "type": "String"
+    },
+    "address1_primarycontactname": {
+      "type": "String"
+    },
+    "address1_shippingmethodcode": {
+      "type": "Picklist"
+    },
+    "address1_shippingmethodcodename": {
+      "type": "Virtual"
+    },
+    "address1_stateorprovince": {
+      "type": "String"
+    },
+    "address1_telephone1": {
+      "type": "String"
+    },
+    "address1_telephone2": {
+      "type": "String"
+    },
+    "address1_telephone3": {
+      "type": "String"
+    },
+    "address1_upszone": {
+      "type": "String"
+    },
+    "address1_utcoffset": {
+      "type": "Integer"
+    },
+    "address2_addressid": {
+      "type": "Uniqueidentifier"
+    },
+    "address2_addresstypecode": {
+      "type": "Picklist"
+    },
+    "address2_addresstypecodename": {
+      "type": "Virtual"
+    },
+    "address2_city": {
+      "type": "String"
+    },
+    "address2_composite": {
+      "type": "Memo"
+    },
+    "address2_country": {
+      "type": "String"
+    },
+    "address2_county": {
+      "type": "String"
+    },
+    "address2_fax": {
+      "type": "String"
+    },
+    "address2_freighttermscode": {
+      "type": "Picklist"
+    },
+    "address2_freighttermscodename": {
+      "type": "Virtual"
+    },
+    "address2_latitude": {
+      "type": "Double"
+    },
+    "address2_line1": {
+      "type": "String"
+    },
+    "address2_line2": {
+      "type": "String"
+    },
+    "address2_line3": {
+      "type": "String"
+    },
+    "address2_longitude": {
+      "type": "Double"
+    },
+    "address2_name": {
+      "type": "String"
+    },
+    "address2_postalcode": {
+      "type": "String"
+    },
+    "address2_postofficebox": {
+      "type": "String"
+    },
+    "address2_primarycontactname": {
+      "type": "String"
+    },
+    "address2_shippingmethodcode": {
+      "type": "Picklist"
+    },
+    "address2_shippingmethodcodename": {
+      "type": "Virtual"
+    },
+    "address2_stateorprovince": {
+      "type": "String"
+    },
+    "address2_telephone1": {
+      "type": "String"
+    },
+    "address2_telephone2": {
+      "type": "String"
+    },
+    "address2_telephone3": {
+      "type": "String"
+    },
+    "address2_upszone": {
+      "type": "String"
+    },
+    "address2_utcoffset": {
+      "type": "Integer"
+    },
+    "address3_addressid": {
+      "type": "Uniqueidentifier"
+    },
+    "address3_addresstypecode": {
+      "type": "Picklist"
+    },
+    "address3_addresstypecodename": {
+      "type": "Virtual"
+    },
+    "address3_city": {
+      "type": "String"
+    },
+    "address3_composite": {
+      "type": "Memo"
+    },
+    "address3_country": {
+      "type": "String"
+    },
+    "address3_county": {
+      "type": "String"
+    },
+    "address3_fax": {
+      "type": "String"
+    },
+    "address3_freighttermscode": {
+      "type": "Picklist"
+    },
+    "address3_freighttermscodename": {
+      "type": "Virtual"
+    },
+    "address3_latitude": {
+      "type": "Double"
+    },
+    "address3_line1": {
+      "type": "String"
+    },
+    "address3_line2": {
+      "type": "String"
+    },
+    "address3_line3": {
+      "type": "String"
+    },
+    "address3_longitude": {
+      "type": "Double"
+    },
+    "address3_name": {
+      "type": "String"
+    },
+    "address3_postalcode": {
+      "type": "String"
+    },
+    "address3_postofficebox": {
+      "type": "String"
+    },
+    "address3_primarycontactname": {
+      "type": "String"
+    },
+    "address3_shippingmethodcode": {
+      "type": "Picklist"
+    },
+    "address3_shippingmethodcodename": {
+      "type": "Virtual"
+    },
+    "address3_stateorprovince": {
+      "type": "String"
+    },
+    "address3_telephone1": {
+      "type": "String"
+    },
+    "address3_telephone2": {
+      "type": "String"
+    },
+    "address3_telephone3": {
+      "type": "String"
+    },
+    "address3_upszone": {
+      "type": "String"
+    },
+    "address3_utcoffset": {
+      "type": "Integer"
+    },
+    "adx_confirmremovepassword": {
+      "type": "Boolean"
+    },
+    "adx_confirmremovepasswordname": {
+      "type": "Virtual"
+    },
+    "adx_createdbyipaddress": {
+      "type": "String"
+    },
+    "adx_createdbyusername": {
+      "type": "String"
+    },
+    "adx_identity_accessfailedcount": {
+      "type": "Integer"
+    },
+    "adx_identity_emailaddress1confirmed": {
+      "type": "Boolean"
+    },
+    "adx_identity_emailaddress1confirmedname": {
+      "type": "Virtual"
+    },
+    "adx_identity_lastsuccessfullogin": {
+      "type": "DateTime"
+    },
+    "adx_identity_locallogindisabled": {
+      "type": "Boolean"
+    },
+    "adx_identity_locallogindisabledname": {
+      "type": "Virtual"
+    },
+    "adx_identity_lockoutenabled": {
+      "type": "Boolean"
+    },
+    "adx_identity_lockoutenabledname": {
+      "type": "Virtual"
+    },
+    "adx_identity_lockoutenddate": {
+      "type": "DateTime"
+    },
+    "adx_identity_logonenabled": {
+      "type": "Boolean"
+    },
+    "adx_identity_logonenabledname": {
+      "type": "Virtual"
+    },
+    "adx_identity_mobilephoneconfirmed": {
+      "type": "Boolean"
+    },
+    "adx_identity_mobilephoneconfirmedname": {
+      "type": "Virtual"
+    },
+    "adx_identity_newpassword": {
+      "type": "String"
+    },
+    "adx_identity_passwordhash": {
+      "type": "String"
+    },
+    "adx_identity_securitystamp": {
+      "type": "String"
+    },
+    "adx_identity_twofactorenabled": {
+      "type": "Boolean"
+    },
+    "adx_identity_twofactorenabledname": {
+      "type": "Virtual"
+    },
+    "adx_identity_username": {
+      "type": "String"
+    },
+    "adx_modifiedbyipaddress": {
+      "type": "String"
+    },
+    "adx_modifiedbyusername": {
+      "type": "String"
+    },
+    "adx_organizationname": {
+      "type": "String"
+    },
+    "adx_preferredlanguageid": {
+      "type": "Lookup"
+    },
+    "adx_preferredlanguageidname": {
+      "type": "String"
+    },
+    "adx_preferredlcid": {
+      "type": "Integer"
+    },
+    "adx_profilealert": {
+      "type": "Boolean"
+    },
+    "adx_profilealertdate": {
+      "type": "DateTime"
+    },
+    "adx_profilealertinstructions": {
+      "type": "Memo"
+    },
+    "adx_profilealertname": {
+      "type": "Virtual"
+    },
+    "adx_profileisanonymous": {
+      "type": "Boolean"
+    },
+    "adx_profileisanonymousname": {
+      "type": "Virtual"
+    },
+    "adx_profilelastactivity": {
+      "type": "DateTime"
+    },
+    "adx_profilemodifiedon": {
+      "type": "DateTime"
+    },
+    "adx_publicprofilecopy": {
+      "type": "Memo"
+    },
+    "adx_timezone": {
+      "type": "Integer"
+    },
+    "aging30": {
+      "type": "Money"
+    },
+    "aging30_base": {
+      "type": "Money"
+    },
+    "aging60": {
+      "type": "Money"
+    },
+    "aging60_base": {
+      "type": "Money"
+    },
+    "aging90": {
+      "type": "Money"
+    },
+    "aging90_base": {
+      "type": "Money"
+    },
+    "anniversary": {
+      "type": "DateTime"
+    },
+    "annualincome": {
+      "type": "Money"
+    },
+    "annualincome_base": {
+      "type": "Money"
+    },
+    "assistantname": {
+      "type": "String"
+    },
+    "assistantphone": {
+      "type": "String"
+    },
+    "birthdate": {
+      "type": "DateTime"
+    },
+    "business2": {
+      "type": "String"
+    },
+    "callback": {
+      "type": "String"
+    },
+    "childrensnames": {
+      "type": "String"
+    },
+    "company": {
+      "type": "String"
+    },
+    "contactid": {
+      "type": "Uniqueidentifier"
+    },
+    "createdby": {
+      "type": "Lookup"
+    },
+    "createdbyexternalparty": {
+      "type": "Lookup"
+    },
+    "createdbyexternalpartyname": {
+      "type": "String"
+    },
+    "createdbyexternalpartyyominame": {
+      "type": "String"
+    },
+    "createdbyname": {
+      "type": "String"
+    },
+    "createdbyyominame": {
+      "type": "String"
+    },
+    "createdon": {
+      "type": "DateTime"
+    },
+    "createdonbehalfby": {
+      "type": "Lookup"
+    },
+    "createdonbehalfbyname": {
+      "type": "String"
+    },
+    "createdonbehalfbyyominame": {
+      "type": "String"
+    },
+    "creditlimit": {
+      "type": "Money"
+    },
+    "creditlimit_base": {
+      "type": "Money"
+    },
+    "creditonhold": {
+      "type": "Boolean"
+    },
+    "creditonholdname": {
+      "type": "Virtual"
+    },
+    "customersizecode": {
+      "type": "Picklist"
+    },
+    "customersizecodename": {
+      "type": "Virtual"
+    },
+    "customertypecode": {
+      "type": "Picklist"
+    },
+    "customertypecodename": {
+      "type": "Virtual"
+    },
+    "department": {
+      "type": "String"
+    },
+    "description": {
+      "type": "Memo"
+    },
+    "donotbulkemail": {
+      "type": "Boolean"
+    },
+    "donotbulkemailname": {
+      "type": "Virtual"
+    },
+    "donotbulkpostalmail": {
+      "type": "Boolean"
+    },
+    "donotbulkpostalmailname": {
+      "type": "Virtual"
+    },
+    "donotemail": {
+      "type": "Boolean"
+    },
+    "donotemailname": {
+      "type": "Virtual"
+    },
+    "donotfax": {
+      "type": "Boolean"
+    },
+    "donotfaxname": {
+      "type": "Virtual"
+    },
+    "donotphone": {
+      "type": "Boolean"
+    },
+    "donotphonename": {
+      "type": "Virtual"
+    },
+    "donotpostalmail": {
+      "type": "Boolean"
+    },
+    "donotpostalmailname": {
+      "type": "Virtual"
+    },
+    "donotsendmarketingmaterialname": {
+      "type": "Virtual"
+    },
+    "donotsendmm": {
+      "type": "Boolean"
+    },
+    "educationcode": {
+      "type": "Picklist"
+    },
+    "educationcodename": {
+      "type": "Virtual"
+    },
+    "elfp_casecontacttype": {
+      "type": "Picklist"
+    },
+    "elfp_casecontacttypename": {
+      "type": "Virtual"
+    },
+    "elfp_lawfirmcontacttype": {
+      "type": "Picklist"
+    },
+    "elfp_lawfirmcontacttypename": {
+      "type": "Virtual"
+    },
+    "emailaddress1": {
+      "type": "String"
+    },
+    "emailaddress2": {
+      "type": "String"
+    },
+    "emailaddress3": {
+      "type": "String"
+    },
+    "employeeid": {
+      "type": "String"
+    },
+    "entityimage": {
+      "type": "Image"
+    },
+    "entityimage_timestamp": {
+      "type": "BigInt"
+    },
+    "entityimage_url": {
+      "type": "String"
+    },
+    "entityimageid": {
+      "type": "Uniqueidentifier"
+    },
+    "exchangerate": {
+      "type": "Decimal"
+    },
+    "externaluseridentifier": {
+      "type": "String"
+    },
+    "familystatuscode": {
+      "type": "Picklist"
+    },
+    "familystatuscodename": {
+      "type": "Virtual"
+    },
+    "fax": {
+      "type": "String"
+    },
+    "firstname": {
+      "type": "String"
+    },
+    "followemail": {
+      "type": "Boolean"
+    },
+    "followemailname": {
+      "type": "Virtual"
+    },
+    "ftpsiteurl": {
+      "type": "String"
+    },
+    "fullname": {
+      "type": "String"
+    },
+    "gendercode": {
+      "type": "Picklist"
+    },
+    "gendercodename": {
+      "type": "Virtual"
+    },
+    "governmentid": {
+      "type": "String"
+    },
+    "haschildrencode": {
+      "type": "Picklist"
+    },
+    "haschildrencodename": {
+      "type": "Virtual"
+    },
+    "home2": {
+      "type": "String"
+    },
+    "importsequencenumber": {
+      "type": "Integer"
+    },
+    "isautocreate": {
+      "type": "Boolean"
+    },
+    "isbackofficecustomer": {
+      "type": "Boolean"
+    },
+    "isbackofficecustomername": {
+      "type": "Virtual"
+    },
+    "isprivate": {
+      "type": "Boolean"
+    },
+    "isprivatename": {
+      "type": "Virtual"
+    },
+    "jobtitle": {
+      "type": "String"
+    },
+    "lastname": {
+      "type": "String"
+    },
+    "lastonholdtime": {
+      "type": "DateTime"
+    },
+    "lastusedincampaign": {
+      "type": "DateTime"
+    },
+    "leadsourcecode": {
+      "type": "Picklist"
+    },
+    "leadsourcecodename": {
+      "type": "Virtual"
+    },
+    "managername": {
+      "type": "String"
+    },
+    "managerphone": {
+      "type": "String"
+    },
+    "marketingonly": {
+      "type": "Boolean"
+    },
+    "marketingonlyname": {
+      "type": "Virtual"
+    },
+    "mastercontactidname": {
+      "type": "String"
+    },
+    "mastercontactidyominame": {
+      "type": "String"
+    },
+    "masterid": {
+      "type": "Lookup"
+    },
+    "merged": {
+      "type": "Boolean"
+    },
+    "mergedname": {
+      "type": "Virtual"
+    },
+    "middlename": {
+      "type": "String"
+    },
+    "mobilephone": {
+      "type": "String"
+    },
+    "modifiedby": {
+      "type": "Lookup"
+    },
+    "modifiedbyexternalparty": {
+      "type": "Lookup"
+    },
+    "modifiedbyexternalpartyname": {
+      "type": "String"
+    },
+    "modifiedbyexternalpartyyominame": {
+      "type": "String"
+    },
+    "modifiedbyname": {
+      "type": "String"
+    },
+    "modifiedbyyominame": {
+      "type": "String"
+    },
+    "modifiedon": {
+      "type": "DateTime"
+    },
+    "modifiedonbehalfby": {
+      "type": "Lookup"
+    },
+    "modifiedonbehalfbyname": {
+      "type": "String"
+    },
+    "modifiedonbehalfbyyominame": {
+      "type": "String"
+    },
+    "msa_managingpartnerid": {
+      "type": "Lookup"
+    },
+    "msa_managingpartneridname": {
+      "type": "String"
+    },
+    "msa_managingpartneridyominame": {
+      "type": "String"
+    },
+    "msdyn_disablewebtracking": {
+      "type": "Boolean"
+    },
+    "msdyn_disablewebtrackingname": {
+      "type": "Virtual"
+    },
+    "msdyn_isminor": {
+      "type": "Boolean"
+    },
+    "msdyn_isminorname": {
+      "type": "Virtual"
+    },
+    "msdyn_isminorwithparentalconsent": {
+      "type": "Boolean"
+    },
+    "msdyn_isminorwithparentalconsentname": {
+      "type": "Virtual"
+    },
+    "msdyn_portaltermsagreementdate": {
+      "type": "DateTime"
+    },
+    "mspp_userpreferredlcid": {
+      "type": "Picklist"
+    },
+    "mspp_userpreferredlcidname": {
+      "type": "Virtual"
+    },
+    "nickname": {
+      "type": "String"
+    },
+    "npcs_entraiduser": {
+      "type": "Lookup"
+    },
+    "npcs_entraidusername": {
+      "type": "String"
+    },
+    "numberofchildren": {
+      "type": "Integer"
+    },
+    "onholdtime": {
+      "type": "Integer"
+    },
+    "overriddencreatedon": {
+      "type": "DateTime"
+    },
+    "ownerid": {
+      "type": "Owner"
+    },
+    "owneridname": {
+      "type": "String"
+    },
+    "owneridtype": {
+      "type": "EntityName"
+    },
+    "owneridyominame": {
+      "type": "String"
+    },
+    "owningbusinessunit": {
+      "type": "Lookup"
+    },
+    "owningbusinessunitname": {
+      "type": "String"
+    },
+    "owningteam": {
+      "type": "Lookup"
+    },
+    "owninguser": {
+      "type": "Lookup"
+    },
+    "pager": {
+      "type": "String"
+    },
+    "parentcontactid": {
+      "type": "Lookup"
+    },
+    "parentcontactidname": {
+      "type": "String"
+    },
+    "parentcontactidyominame": {
+      "type": "String"
+    },
+    "parentcustomerid": {
+      "type": "Customer"
+    },
+    "parentcustomeridname": {
+      "type": "String"
+    },
+    "parentcustomeridtype": {
+      "type": "EntityName"
+    },
+    "parentcustomeridyominame": {
+      "type": "String"
+    },
+    "participatesinworkflow": {
+      "type": "Boolean"
+    },
+    "participatesinworkflowname": {
+      "type": "Virtual"
+    },
+    "paymenttermscode": {
+      "type": "Picklist"
+    },
+    "paymenttermscodename": {
+      "type": "Virtual"
+    },
+    "preferredappointmentdaycode": {
+      "type": "Picklist"
+    },
+    "preferredappointmentdaycodename": {
+      "type": "Virtual"
+    },
+    "preferredappointmenttimecode": {
+      "type": "Picklist"
+    },
+    "preferredappointmenttimecodename": {
+      "type": "Virtual"
+    },
+    "preferredcontactmethodcode": {
+      "type": "Picklist"
+    },
+    "preferredcontactmethodcodename": {
+      "type": "Virtual"
+    },
+    "preferredsystemuserid": {
+      "type": "Lookup"
+    },
+    "preferredsystemuseridname": {
+      "type": "String"
+    },
+    "preferredsystemuseridyominame": {
+      "type": "String"
+    },
+    "processid": {
+      "type": "Uniqueidentifier"
+    },
+    "salutation": {
+      "type": "String"
+    },
+    "shippingmethodcode": {
+      "type": "Picklist"
+    },
+    "shippingmethodcodename": {
+      "type": "Virtual"
+    },
+    "slaid": {
+      "type": "Lookup"
+    },
+    "slainvokedid": {
+      "type": "Lookup"
+    },
+    "slainvokedidname": {
+      "type": "String"
+    },
+    "slaname": {
+      "type": "String"
+    },
+    "spousesname": {
+      "type": "String"
+    },
+    "stageid": {
+      "type": "Uniqueidentifier"
+    },
+    "statecode": {
+      "type": "State"
+    },
+    "statecodename": {
+      "type": "Virtual"
+    },
+    "statuscode": {
+      "type": "Status"
+    },
+    "statuscodename": {
+      "type": "Virtual"
+    },
+    "subscriptionid": {
+      "type": "Uniqueidentifier"
+    },
+    "suffix": {
+      "type": "String"
+    },
+    "telephone1": {
+      "type": "String"
+    },
+    "telephone2": {
+      "type": "String"
+    },
+    "telephone3": {
+      "type": "String"
+    },
+    "territorycode": {
+      "type": "Picklist"
+    },
+    "territorycodename": {
+      "type": "Virtual"
+    },
+    "timespentbymeonemailandmeetings": {
+      "type": "String"
+    },
+    "timezoneruleversionnumber": {
+      "type": "Integer"
+    },
+    "transactioncurrencyid": {
+      "type": "Lookup"
+    },
+    "transactioncurrencyidname": {
+      "type": "String"
+    },
+    "traversedpath": {
+      "type": "String"
+    },
+    "utcconversiontimezonecode": {
+      "type": "Integer"
+    },
+    "versionnumber": {
+      "type": "BigInt"
+    },
+    "websiteurl": {
+      "type": "String"
+    },
+    "yomifirstname": {
+      "type": "String"
+    },
+    "yomifullname": {
+      "type": "String"
+    },
+    "yomilastname": {
+      "type": "String"
+    },
+    "yomimiddlename": {
+      "type": "String"
+    }
+  }
+}

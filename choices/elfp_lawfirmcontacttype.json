@@ -1,0 +1,66 @@
+[
+  {
+    "Label":"Defendant",
+    "Value":708650000
+  },
+  {
+    "Label":"Co-Defendant",
+    "Value":708650001
+  },
+  {
+    "Label":"Plaintiff",
+    "Value":708650002
+  },
+  {
+    "Label":"Petitioner",
+    "Value":708650003
+  },
+  {
+    "Label":"Respondent",
+    "Value":708650004
+  },
+  {
+    "Label":"Witness",
+    "Value":708650005
+  },
+  {
+    "Label":"Case Party - Minor",
+    "Value":708650006
+  },
+  {
+    "Label":"Case Party - Adult",
+    "Value":708650007
+  },
+  {
+    "Label":"Law Enforcement",
+    "Value":708650008
+  },
+  {
+    "Label":"Attorney",
+    "Value":708650009
+  },
+  {
+    "Label":"Clerk",
+    "Value":708650010
+  },
+  {
+    "Label":"3rd Party Servicer",
+    "Value":708650011
+  },
+  {
+    "Label":"Judge",
+    "Value":708650012
+  },
+  {
+    "Label":"Judicial Officer\/Assistant",
+    "Value":708650013
+  },
+  {
+    "Label":"Provider",
+    "Value":708650014
+  },
+  {
+    "Label":"Payer",
+    "Value":708650015
+  }
+]

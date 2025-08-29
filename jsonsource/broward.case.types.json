@@ -1,0 +1,2528 @@
+[
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PLI",
+        "CaseTypeDesc": "Products Liability"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PIPNF",
+        "CaseTypeDesc": "PIP Transfer Case"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "ANEG",
+        "CaseTypeDesc": "Auto Negligence"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CACT",
+        "CaseTypeDesc": "Condominium Action"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CIND",
+        "CaseTypeDesc": "Contract and Indebtedness"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "EMTR",
+        "CaseTypeDesc": "Emergency Medical Treatment"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CRJU",
+        "CaseTypeDesc": "Civil Restitution Judgment"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "INTR",
+        "CaseTypeDesc": "Interpleader"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FARR",
+        "CaseTypeDesc": "False Arrest"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "ETIM",
+        "CaseTypeDesc": "Extension of Time"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FORF",
+        "CaseTypeDesc": "Forfeiture (Prior to 7/1/16)"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PTES",
+        "CaseTypeDesc": "Perpetuate Testimony"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FRAU",
+        "CaseTypeDesc": "Fraud"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "EXTR",
+        "CaseTypeDesc": "Extradition"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "IPRO",
+        "CaseTypeDesc": "Invasion of Property"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "TPIN",
+        "CaseTypeDesc": "Temporary / Permanent Injunction"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "MAND",
+        "CaseTypeDesc": "Mandamus"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FJUD",
+        "CaseTypeDesc": "Foreign Judgment (Civil)"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PNDO",
+        "CaseTypeDesc": "Partition/Non-Domestic +"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OCIV",
+        "CaseTypeDesc": "Other Civil (prior to 1/1/10)"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "ABATT",
+        "CaseTypeDesc": "Assault And Battery"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "JRAC",
+        "CaseTypeDesc": "Involuntary Civil Commitment of Sexually Violent Predators"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RTEN",
+        "CaseTypeDesc": "Removal of Tenant"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DHEA",
+        "CaseTypeDesc": "Demand For Hearing"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PROH",
+        "CaseTypeDesc": "Prohibition"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "EDOM",
+        "CaseTypeDesc": "Eminent Domain"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "APHE",
+        "CaseTypeDesc": "Adversarial Prelim Hearing"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "EFJU",
+        "CaseTypeDesc": "Enforcement of Foreign Judgment"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "BVAL",
+        "CaseTypeDesc": "Bond Validation"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "AMSE",
+        "CaseTypeDesc": "Approve Minor's Settlement"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SEQU",
+        "CaseTypeDesc": "Sequestration"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CAAW",
+        "CaseTypeDesc": "Confirm Arbitration Award"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "REPL",
+        "CaseTypeDesc": "Replevin"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CTAS",
+        "CaseTypeDesc": "Contest Tax Assessment"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DJUD",
+        "CaseTypeDesc": "Declaratory Judgment"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "AADM",
+        "CaseTypeDesc": "Appeal (Administrative)"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "ACER",
+        "CaseTypeDesc": "Appeal (Certiorari)"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "ACC",
+        "CaseTypeDesc": "Appeal (County Court)"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "BOES",
+        "CaseTypeDesc": "Bond Estreature"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CWAR",
+        "CaseTypeDesc": "Citrus Warrant"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "HCORP",
+        "CaseTypeDesc": "Habeas Corpus (Civil)"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "HCOR",
+        "CaseTypeDesc": "Habeas Corpus (Criminal)"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PLDM",
+        "CaseTypeDesc": "Product Liability/Del-Monte"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PLA",
+        "CaseTypeDesc": "Products Liability (Armstrong)"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PLIA",
+        "CaseTypeDesc": "Products Liability/Asbestos"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PLTH",
+        "CaseTypeDesc": "Products Liability/Tissue Harvesting"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PLTL",
+        "CaseTypeDesc": "Products Liability/Tobacco Litigation"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "AAAC",
+        "CaseTypeDesc": "XX Animal Abuse Action"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "ABAN",
+        "CaseTypeDesc": "XX Abandonment No Fee"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "AREC",
+        "CaseTypeDesc": "XX Auto Recovery"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CFJU1",
+        "CaseTypeDesc": "CC Contest Foreign Jgmt up to  $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CRL",
+        "CaseTypeDesc": "Civil Restitution Lien +"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CRL1",
+        "CaseTypeDesc": "Civil Rest Lien: > 100 < 2500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CRL2",
+        "CaseTypeDesc": "Civil Rest Lien - No Fee (SP)"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CVI1",
+        "CaseTypeDesc": "Code Violation"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CVI2",
+        "CaseTypeDesc": "Code Violation < $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CVI3",
+        "CaseTypeDesc": "Code Violation >100 - 500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CVI4",
+        "CaseTypeDesc": "Code Violation >500 - 2500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CVI5",
+        "CaseTypeDesc": "Code Violation >2500 - 5000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CVIO",
+        "CaseTypeDesc": "Code Violation Citation"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DAMA",
+        "CaseTypeDesc": "Damages $100 - $2500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DDA5",
+        "CaseTypeDesc": "Distress/Damages > $8,000 - $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DDAM",
+        "CaseTypeDesc": "Distress SP Damages +"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DDNF",
+        "CaseTypeDesc": "SP Distress/Damages No Fee"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DHEA1",
+        "CaseTypeDesc": "XX Demand for Hearing"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DIST",
+        "CaseTypeDesc": "Distress < $5000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "EFJU1",
+        "CaseTypeDesc": "CC Enforce Foreign Jgmt up to $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FBIL",
+        "CaseTypeDesc": "SP Fee Billed $2,500 - $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FOR3",
+        "CaseTypeDesc": "CC Foreclosure No Fee"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OFNM1",
+        "CaseTypeDesc": "XX Other Filings (Non Monetary)"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PIP",
+        "CaseTypeDesc": "* PIP  Small Claims +"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PWA",
+        "CaseTypeDesc": "Pre-Jgmt Writ of Attachment +"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PWAT",
+        "CaseTypeDesc": "Prejgmt Writ of Attachment $100 - $2500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PWG",
+        "CaseTypeDesc": "Pre-Jgmt Writ of Garn +"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "REP1",
+        "CaseTypeDesc": "CC Replevin more than $8,000 up to $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "ROT",
+        "CaseTypeDesc": "* Removal of Tenant +"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SCLA",
+        "CaseTypeDesc": "* Small Claims +"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SCLA2",
+        "CaseTypeDesc": "SP Damages <$2500 - No Fee"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SRE5",
+        "CaseTypeDesc": "SP Summary Replevin <$2,500 No Fee"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SREP",
+        "CaseTypeDesc": "Summary Replevin $100 - $2500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SREPL",
+        "CaseTypeDesc": "Summary Replevin +"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CPTC",
+        "CaseTypeDesc": "Cases Prior to 1990 (Disposed/Open)"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PWGA",
+        "CaseTypeDesc": "Prejgmt Writ/Garn $100 - $2500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PDISC",
+        "CaseTypeDesc": "Prior Disposed Case - CV +"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "ACON",
+        "CaseTypeDesc": "XX Animal Control"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PCAA",
+        "CaseTypeDesc": "Petition Confirm Arbitration Award"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PAMS",
+        "CaseTypeDesc": "Petition Approve Minor Settlement"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPOR3",
+        "CaseTypeDesc": "Real Prop Other =/>$250,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "NBG",
+        "CaseTypeDesc": "Neg - Business Governance"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPOR2",
+        "CaseTypeDesc": "Real Prop Other - >$50K - <$250,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPOR1",
+        "CaseTypeDesc": "Real Prop Other - $0 - $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "NBT",
+        "CaseTypeDesc": "Neg - Business Tort"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPNHRF3",
+        "CaseTypeDesc": "Real Prop Non-Homestead Res Fore =/>$250,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPNHRF2",
+        "CaseTypeDesc": "Real Prop Non-Homestead Res Fore - >$50K - <$250,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "NETT",
+        "CaseTypeDesc": "Neg - Environmental/Toxic Tort"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPNHRF1",
+        "CaseTypeDesc": "Real Prop Non-Homestead Res Fore - $0 - $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPHRF3",
+        "CaseTypeDesc": "Real Prop Homestead Res Fore =/>$250,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "NTPI",
+        "CaseTypeDesc": "Neg - Third Pty Indemnification"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "NCD",
+        "CaseTypeDesc": "Neg - Construction Defect"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPHRF2",
+        "CaseTypeDesc": "Real Prop Homestead Res Fore - >$50K - <$250,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "NMT",
+        "CaseTypeDesc": "Neg - Mass Tort"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPHRF1",
+        "CaseTypeDesc": "Real Prop Homestead Res Fore - $0 - $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPCF3",
+        "CaseTypeDesc": "Real Prop Comm Foreclosure =/>$250,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPCF2",
+        "CaseTypeDesc": "Real Prop Comm Foreclosure - >$50K - <$250,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPCF1",
+        "CaseTypeDesc": "Real Prop Comm Foreclosure - $0 - $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PMALO",
+        "CaseTypeDesc": "Professional Malpractice - Other"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PMALM",
+        "CaseTypeDesc": "Professional Malpractice - Medical"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PMALB",
+        "CaseTypeDesc": "Professional Malpractice - Business"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OTH",
+        "CaseTypeDesc": "Other"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OTLI",
+        "CaseTypeDesc": "Other - Trust Litigation"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OTSE",
+        "CaseTypeDesc": "Other - Trade Secret"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OSLI",
+        "CaseTypeDesc": "Other - Securities Litigation"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OSDA",
+        "CaseTypeDesc": "Other - Shareholder Derivative Action"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "NNS",
+        "CaseTypeDesc": "Neg - Negligent Security"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OLSL",
+        "CaseTypeDesc": "Other - Libel/Slander"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OIPR",
+        "CaseTypeDesc": "Other - Intellectual Property"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "NHN",
+        "CaseTypeDesc": "Neg - Nursing Home Negligence"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OICL",
+        "CaseTypeDesc": "Other - Insurance Claim"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "NPLC",
+        "CaseTypeDesc": "Neg - Premises Liability Commercial"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "ODEO",
+        "CaseTypeDesc": "Other - Discrimination Employment or Other"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OCTR",
+        "CaseTypeDesc": "Other - Corporate Trust"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "NPLR",
+        "CaseTypeDesc": "Neg - Premises Liability Residential"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "NOTH",
+        "CaseTypeDesc": "Neg - Negligence Other"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OATTR",
+        "CaseTypeDesc": "Other - Anti-trust/Trade Regulation"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OBTR",
+        "CaseTypeDesc": "Other - Business Transaction"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OCCPA",
+        "CaseTypeDesc": "Other - Constitutional Challenge Proposed Amendment"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OCCSO",
+        "CaseTypeDesc": "Other - Constitutional Challenge Statute or Ordinance"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "AP",
+        "CaseTypeDesc": "Appeals"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PLCD",
+        "CaseTypeDesc": "Products Liability/Chinese Drywall"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "HIC",
+        "CaseTypeDesc": "Hip Implant/Consolidated/Non-SRS"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SPPI",
+        "CaseTypeDesc": "Small Claims  - Property Insurance Claim"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SPCC",
+        "CaseTypeDesc": "Small Claims - Credit Card Debt"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FORFE",
+        "CaseTypeDesc": "Forfeiture"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "LBON",
+        "CaseTypeDesc": "Landlord Bond"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "UDET",
+        "CaseTypeDesc": "Chapter 82 - Unlawful Detainer"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SACC",
+        "CaseTypeDesc": "Suspense Accounts - Circuit Civil"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SACO",
+        "CaseTypeDesc": "Suspense Accounts - County Civil"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CCCC1",
+        "CaseTypeDesc": "CC Credit Card Debt more than $8,000 up to $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CCCC2",
+        "CaseTypeDesc": "CC Credit Card Debt more than $15,000 up to $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CFJU2",
+        "CaseTypeDesc": "CC Contest Foreign Jgmt more than $15,000 up to $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CPIC1",
+        "CaseTypeDesc": "CC Prop Ins Claims more than $8,000 up to $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CPIC2",
+        "CaseTypeDesc": "CC Prop Ins Claims more than $15,000 up to $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DDA6",
+        "CaseTypeDesc": "Distress/Damages >$15,000 - $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DMG2",
+        "CaseTypeDesc": "CC Damages more than $8,000 up to $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DMG3",
+        "CaseTypeDesc": "CC Damages more than $15,000 up to $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "EFJU2",
+        "CaseTypeDesc": "CC Enforce Foreign Jgmt more than $15,000 up to $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "EQU3",
+        "CaseTypeDesc": "CC Equity up to $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "EQU4",
+        "CaseTypeDesc": "CC Equity more than $15,000 up to $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FORE1",
+        "CaseTypeDesc": "Foreclosure - Consolidated Foreclosure/Timeshare"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FORE2",
+        "CaseTypeDesc": "Real Property/Mortgage Foreclosure $1 - $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FORE3",
+        "CaseTypeDesc": "Real Property/Mortgage Foreclosure $15,001 - $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PIPC",
+        "CaseTypeDesc": "PIP Claims more than $8,000 up to $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PIPCL",
+        "CaseTypeDesc": "PIP Claims more than $15,000 up to $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PWAT1",
+        "CaseTypeDesc": "CC Pre-Jgmt Writ/Attachment more than $8,000 up to $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PWAT2",
+        "CaseTypeDesc": "CC Pre-Jgmt Writ/Attachment more than $15,000 up to $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PWGA1",
+        "CaseTypeDesc": "CC Pre-Jgmt Writ of Garn more than $8,000 up to $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PWGA2",
+        "CaseTypeDesc": "CC Pre-Jgmt Writ of Garn more than $15,000 up to $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "REP2",
+        "CaseTypeDesc": "CC Replevin more than $15,000 up to $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC1",
+        "CaseTypeDesc": "SC Damages up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC2",
+        "CaseTypeDesc": "SC Damages more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC3",
+        "CaseTypeDesc": "SC Damages more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC4",
+        "CaseTypeDesc": "SC Damages more than $2,500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC5",
+        "CaseTypeDesc": "SC Damages more than $5,000 up to $8,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC6",
+        "CaseTypeDesc": "SC PIP  up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC7",
+        "CaseTypeDesc": "SC PIP more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC8",
+        "CaseTypeDesc": "SC PIP more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC9",
+        "CaseTypeDesc": "SC PIP more than $2,500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC10",
+        "CaseTypeDesc": "SC PIP more than $5,000 up to $8,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC11",
+        "CaseTypeDesc": "SC Credit Card Debt up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC12",
+        "CaseTypeDesc": "SC Credit Card Debt more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC13",
+        "CaseTypeDesc": "SC Credit Card Debt more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC14",
+        "CaseTypeDesc": "SC Credit Card Debt more than $2,500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC15",
+        "CaseTypeDesc": "SC Credit Card Debt more than $5,000 up to $8,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC16",
+        "CaseTypeDesc": "SC Prop Ins Claim up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC17",
+        "CaseTypeDesc": "SC Prop Ins Claim more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC18",
+        "CaseTypeDesc": "SC Prop Ins Claim more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC19",
+        "CaseTypeDesc": "SC Prop Ins Claim more than $2,500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC20",
+        "CaseTypeDesc": "SC Prop Ins Claim more than $5,000 up to $8,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RT1",
+        "CaseTypeDesc": "* Removal of Tenant"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RT2",
+        "CaseTypeDesc": "* Removal of Tenant  & Dmgs </=$15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RT3",
+        "CaseTypeDesc": "* Removal of Tenant & Dmgs >$15k - $30k"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RT4",
+        "CaseTypeDesc": "* Distress for Rent and Eviction"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC21",
+        "CaseTypeDesc": "Summary Replevin up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC22",
+        "CaseTypeDesc": "Summary Replevin more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC23",
+        "CaseTypeDesc": "Summary Replevin more than $500 up to $2500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC24",
+        "CaseTypeDesc": "Summary Replevin more than $2500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC25",
+        "CaseTypeDesc": "Summary Replevin more than $5,000 up to $8,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC26",
+        "CaseTypeDesc": "Summary Replevin with Damages up to $1,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC27",
+        "CaseTypeDesc": "Civil Restitution Lien up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC28",
+        "CaseTypeDesc": "Civil Restitution Lien more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC29",
+        "CaseTypeDesc": "Civil Restitution Lien more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC30",
+        "CaseTypeDesc": "Civil Restitution Lien more than $2,500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC31",
+        "CaseTypeDesc": "Civil Restitution Lien more than $5,000 up to $8,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC32",
+        "CaseTypeDesc": "* SC Distress/Damages </=$100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC33",
+        "CaseTypeDesc": "* SC Distress/Damages > $100 - $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC34",
+        "CaseTypeDesc": "* SC Distress/Damages > $500 - $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC35",
+        "CaseTypeDesc": "* SC Distress/Damages >$2,500 - $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC36",
+        "CaseTypeDesc": "* SC Distress/Damages >$5,000 - $8,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC37",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ/Attach up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC38",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ/Attach more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC39",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ/Attach more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC40",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ/Attach more than $2,500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC41",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ/Attach more than $5,000 up to $8,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC42",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ of Garn up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC43",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ of Garn more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC44",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ of Garn more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC45",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ of Garn more than $2500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC46",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ of Garn more than $5,000 up to $8,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CC32",
+        "CaseTypeDesc": "Civil Restitution Lien more than $8,000 up to $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CC33",
+        "CaseTypeDesc": "Civil Restitution Lien more than $15,000 up to $30,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RT5",
+        "CaseTypeDesc": "* Removal of Tenant  Residential"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RT6",
+        "CaseTypeDesc": "* Removal of Tenant  Residential & Dmgs"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RT7",
+        "CaseTypeDesc": "* Removal of Tenant  Non-Residential"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RT8",
+        "CaseTypeDesc": "* Removal of Tenant  Non-Residential & Dmgs"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PIJRE",
+        "CaseTypeDesc": "PIP/Prop Ins Judge Reassign - Temp - COCE Judges"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DJUIN",
+        "CaseTypeDesc": "Declaratory Judgment - Insurance Co"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPCF4",
+        "CaseTypeDesc": "Real Prop Comm Fore $50,000 or Less"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPCF5",
+        "CaseTypeDesc": "Real Prop Comm Fore Between $50,000 and $250,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPCF6",
+        "CaseTypeDesc": "Real Prop Comm Fore $250,000 or More"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPHRF4",
+        "CaseTypeDesc": "Real Prop Homestead Res Fore $50,000 or Less"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPHRF5",
+        "CaseTypeDesc": "Real Prop Homestead Res Fore Between $50,000 and $250,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPHRF6",
+        "CaseTypeDesc": "Real Prop Homestead Res Fore $250,000 or More"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPNHRF4",
+        "CaseTypeDesc": "Real Prop NonHomestead Res Fore $50,000 or Less"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPNHRF5",
+        "CaseTypeDesc": "Real Prop NonHomestead Res Fore Between $50,000 and $250,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPNHRF6",
+        "CaseTypeDesc": "Real Prop NonHomestead Res Fore $250,000 or More"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPOR4",
+        "CaseTypeDesc": "Real Prop Other Fore $50,000 or Less"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPOR5",
+        "CaseTypeDesc": "Real Prop Other Fore Between $50,000 and $250,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RPOR6",
+        "CaseTypeDesc": "Real Prop Other Fore $250,000 or More"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DMG4",
+        "CaseTypeDesc": "CC Damages more than $30,000 up to $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CFJU3",
+        "CaseTypeDesc": "CC Contest Foreign Jgmt more than $30,000 up to $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CCCC3",
+        "CaseTypeDesc": "CC Credit Card Debt more than $30,000 up to $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "EFJU3",
+        "CaseTypeDesc": "CC Enforce Foreign Jgmt more than $30,000 up to $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "EQU5",
+        "CaseTypeDesc": "CC Equity more than $30,000 up to $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PWAT3",
+        "CaseTypeDesc": "CC Pre-Jgmt Writ/Attachment more than $30,000 up to $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PWGA3",
+        "CaseTypeDesc": "CC Pre-Jgmt Writ of Garn more than $30,000 up to $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CPIC3",
+        "CaseTypeDesc": "CC Prop Ins Claim more than $30,000 up to $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "REP3",
+        "CaseTypeDesc": "CC Replevin more than $30,000 up to $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CC34",
+        "CaseTypeDesc": "Civil Restitution Lien more than $30,000 up to $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "DDA7",
+        "CaseTypeDesc": "Distress/Damages >$30,000 - $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "PIPC3",
+        "CaseTypeDesc": "PIP Claims more than $30,000 up to $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FORE4",
+        "CaseTypeDesc": "Real Property/Mortgage Foreclosure $30,001 - $50,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "OICPL",
+        "CaseTypeDesc": "Other - Insurance Claim Property Loss"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "CFJU4",
+        "CaseTypeDesc": "CC Contest Foreign Jgmt up to  $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "EQU03",
+        "CaseTypeDesc": "CC Equity up to $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC01",
+        "CaseTypeDesc": "SC Damages up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC011",
+        "CaseTypeDesc": "SC Credit Card Debt up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC012",
+        "CaseTypeDesc": "SC Credit Card Debt more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC013",
+        "CaseTypeDesc": "SC Credit Card Debt more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC016",
+        "CaseTypeDesc": "SC Prop Ins Claim up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FORE5",
+        "CaseTypeDesc": "Foreclosure - Consolidated Foreclosure/Timeshare"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC014",
+        "CaseTypeDesc": "SC Credit Card Debt more than $2,500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "FORE6",
+        "CaseTypeDesc": "Real Property/Mortgage Foreclosure $1 - $15,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC017",
+        "CaseTypeDesc": "SC Prop Ins Claim more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC09",
+        "CaseTypeDesc": "SC PIP more than $2,500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC018",
+        "CaseTypeDesc": "SC Prop Ins Claim more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC019",
+        "CaseTypeDesc": "SC Prop Ins Claim more than $2,500 Up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC02",
+        "CaseTypeDesc": "SC Damages more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC08",
+        "CaseTypeDesc": "SC PIP more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC037",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ/Attach up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC03",
+        "CaseTypeDesc": "SC Damages more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC038",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ/Attach more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC039",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ/Attach more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC07",
+        "CaseTypeDesc": "SC PIP more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC04",
+        "CaseTypeDesc": "SC Damages more than $2,500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC042",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ of Garn up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC043",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ of Garn more than $100 up to $500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC044",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ of Garn more than $500 up to $2,500"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC045",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ of Garn more  than $2,500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC06",
+        "CaseTypeDesc": "SC PIP up to $100"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "SC040",
+        "CaseTypeDesc": "SC Pre-Jgmt Writ/Attach more than $2,500 up to $5,000"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "JRPRHC",
+        "CaseTypeDesc": "Petition Filed Pursuant to a Right of Habeas Corpus"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "JRRWA",
+        "CaseTypeDesc": "Release Filed w/ Authorization by Dept/Children & Family"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "JRWOA",
+        "CaseTypeDesc": "Release Filed w/o Authorization by Dept/Children & Families"
+    },
+    {
+        "CourtTypeCode": "CV",
+        "CourtTypeDesc": "Civil",
+        "CaseTypeCode": "RRCCJ",
+        "CaseTypeDesc": "Random Reassignment to Circuit Civil Judge"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "DOM",
+        "CaseTypeDesc": "Diss. of  Marriage +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "AMC",
+        "CaseTypeDesc": "Amend Marriage Certificate+"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "ANNU",
+        "CaseTypeDesc": "Annulment +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "CNNLU",
+        "CaseTypeDesc": "Change of Name"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "CCCU",
+        "CaseTypeDesc": "Child Custody+"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "CCI",
+        "CaseTypeDesc": "Child Custody/IV-D"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "CSI",
+        "CaseTypeDesc": "Child Support/IV-D"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "CSNIVD",
+        "CaseTypeDesc": "Child Support/Non IV-D"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "CSNI",
+        "CaseTypeDesc": "Child Support/Non IV-D +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "DBC",
+        "CaseTypeDesc": "Delayed Birth Certificate +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "DPAT",
+        "CaseTypeDesc": "Disestablishment of Paternity +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "CSD",
+        "CaseTypeDesc": "Child Support Dependency/IV-D"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "DMDI",
+        "CaseTypeDesc": "Dissolution of Marriage (Disposed)"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "DOMNLU",
+        "CaseTypeDesc": "Dissolution of Marriage"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "EASI",
+        "CaseTypeDesc": "Enf Admin Support/IV-D"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "EFJS",
+        "CaseTypeDesc": "Enf of For Jgmt (Support) +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "EFJI",
+        "CaseTypeDesc": "Enf of Foreign Jgmt/IV-D"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "EFJA",
+        "CaseTypeDesc": "Enforcement of Foreign Jgmt Adoption"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "FCTC",
+        "CaseTypeDesc": "Family Court Transfer Code"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "FJM",
+        "CaseTypeDesc": "Florida Jgmt Modification"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "HCF",
+        "CaseTypeDesc": "Habeas Corpus (Family)"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "SVIO",
+        "CaseTypeDesc": "Sexual Violence"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "NCA",
+        "CaseTypeDesc": "Name Change +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "ODRE",
+        "CaseTypeDesc": "Other Domestic Relations +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "OTHE",
+        "CaseTypeDesc": "Other/IV-D"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "PDOM",
+        "CaseTypeDesc": "Partition/Domestic +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "PATE",
+        "CaseTypeDesc": "Paternity +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "PATI",
+        "CaseTypeDesc": "Paternity/IV-D"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "PMNFNLU",
+        "CaseTypeDesc": "Petition for Modification/No Fee"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "PMNLU",
+        "CaseTypeDesc": "Petition for Modification"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "PEFCO",
+        "CaseTypeDesc": "Petition to Enforce Foreign Custody Ord +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "RFCO",
+        "CaseTypeDesc": "Registration of Foreign Custody Order"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "SMAI",
+        "CaseTypeDesc": "Separate Maintenance"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "TCEF",
+        "CaseTypeDesc": "Temp Custody by Extended Family +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "DOMS",
+        "CaseTypeDesc": "Diss. Of Marriage Simplified - Pro Se"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "TPID",
+        "CaseTypeDesc": "Temp/Perm Injunction (Domestic)"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "TPRI",
+        "CaseTypeDesc": "Termination of Parental Rights"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "UPI",
+        "CaseTypeDesc": "UIFSA Petition/IV-D"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "UTNI",
+        "CaseTypeDesc": "UIFSA Transcript/Non-IV-D"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "ADOP",
+        "CaseTypeDesc": "Adoption +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "DVIO",
+        "CaseTypeDesc": "Domestic Violence"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "DVIOL",
+        "CaseTypeDesc": "Dating Violence"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "EFJDV",
+        "CaseTypeDesc": "Enf of For Jgmt-Dom Violence"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "PDISD",
+        "CaseTypeDesc": "Prior Disposed Case - DV +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "PDISF",
+        "CaseTypeDesc": "Prior Disposed Case - FM +"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "RDV",
+        "CaseTypeDesc": "Repeat Violence"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "NREG",
+        "CaseTypeDesc": "Notice of Registration"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "ACERT",
+        "CaseTypeDesc": "Appeal (Certiorari)"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "MANDA",
+        "CaseTypeDesc": "Mandamus"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "PROHI",
+        "CaseTypeDesc": "Prohibition"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "ADOPT",
+        "CaseTypeDesc": "Adoption"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "JW",
+        "CaseTypeDesc": "Judicial Waiver"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "SIN",
+        "CaseTypeDesc": "Stalking Violence"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "PSAO",
+        "CaseTypeDesc": "Petition to Supersede Admin Order"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "PCRAO",
+        "CaseTypeDesc": "Petition to Contest - Requires AO-55"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "SUR",
+        "CaseTypeDesc": "Surrogacy"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "PRPO",
+        "CaseTypeDesc": "Pet for Risk Protection Order- FS790.401"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "IVDPEP",
+        "CaseTypeDesc": "IV-D Pet to Establish Parenting Time Plan"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "ADORO",
+        "CaseTypeDesc": "Administrative DOR Order"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "DVIOA",
+        "CaseTypeDesc": "Domestic Violence After Service"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "DVIOLA",
+        "CaseTypeDesc": "Dating Violence After Service"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "RDVA",
+        "CaseTypeDesc": "Repeat Violence After Service"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "SINA",
+        "CaseTypeDesc": "Stalking Violence After Service"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "SVIOA",
+        "CaseTypeDesc": "Sexual Violence After Service"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "ADORI",
+        "CaseTypeDesc": "Administrative Interstate"
+    },
+    {
+        "CourtTypeCode": "FAM",
+        "CourtTypeDesc": "Family",
+        "CaseTypeCode": "DVRRF",
+        "CaseTypeDesc": "Temporary Random Judicial Reassignment to Family Judge"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "PA",
+        "CaseTypeDesc": "Petition For Administration"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "AA",
+        "CaseTypeDesc": "Administrator Ad-Litem"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "AC",
+        "CaseTypeDesc": "Appoint Commissioner"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "AD",
+        "CaseTypeDesc": "Adversary"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "AL",
+        "CaseTypeDesc": "Administrator Ad-Litem With Letters"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "AN",
+        "CaseTypeDesc": "Ancillary Administration"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "AT",
+        "CaseTypeDesc": "Admit Transcript To Record"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "AW",
+        "CaseTypeDesc": "Admit Will To Record"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "CO",
+        "CaseTypeDesc": "Conservatorship"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "CU",
+        "CaseTypeDesc": "Curatorship"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "CV",
+        "CaseTypeDesc": "Caveat"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "CW",
+        "CaseTypeDesc": "Pet Compel Production Of Will"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "DM",
+        "CaseTypeDesc": "Declar. Death Of Missing Person"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "DB",
+        "CaseTypeDesc": "Determination of Beneficiaries"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "DV",
+        "CaseTypeDesc": "Developmentally Disabled - Person & Property"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "DE",
+        "CaseTypeDesc": "Determine Exempt Property"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "DG",
+        "CaseTypeDesc": "Declaration Preneed Guardian"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "DH",
+        "CaseTypeDesc": "Determination of Heirs"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "DP",
+        "CaseTypeDesc": "Disposition of Personal Prop W/O Admin."
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "ED",
+        "CaseTypeDesc": "Establish Depository Account"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "ER",
+        "CaseTypeDesc": "Enter Rooms and Places"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "FG",
+        "CaseTypeDesc": "Foreign Guardian Sell Prop Non-Res."
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "FW",
+        "CaseTypeDesc": "Foreign Will To Record"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "GA",
+        "CaseTypeDesc": "Guardian Ad-Litem"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "GD",
+        "CaseTypeDesc": "Guardianship of Person & Property"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "DN",
+        "CaseTypeDesc": "Developmentally Disabled - Person Only"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "GM",
+        "CaseTypeDesc": "Guardianship of a Minor"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "GP",
+        "CaseTypeDesc": "Guardianship of Person"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "GY",
+        "CaseTypeDesc": "Guardianship of Property"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "IN",
+        "CaseTypeDesc": "Incapacity"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "MG",
+        "CaseTypeDesc": "Miscellaneous Guardianship"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "MI",
+        "CaseTypeDesc": "Miscellaneous Probate"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "MP",
+        "CaseTypeDesc": "Guardianship Minor - Person Only"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "NT",
+        "CaseTypeDesc": "Notice of Trust"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "PC",
+        "CaseTypeDesc": "Petition For Cremation"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "PW",
+        "CaseTypeDesc": "Purported Will"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "SA",
+        "CaseTypeDesc": "Summary Administration"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "SC",
+        "CaseTypeDesc": "Successor Custodian"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "SD",
+        "CaseTypeDesc": "Open Safe Deposit Box"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "SG",
+        "CaseTypeDesc": "Standby Guardian"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "SM",
+        "CaseTypeDesc": "Settlement Of Minor's Claim"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "ST",
+        "CaseTypeDesc": "Successor Trustee"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "SU",
+        "CaseTypeDesc": "Suggestion Of Capacity"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "SY",
+        "CaseTypeDesc": "Summary Administration Less Than $1,000"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "TR",
+        "CaseTypeDesc": "Trusts"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "TW",
+        "CaseTypeDesc": "Transfer Will To Another State"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "VA",
+        "CaseTypeDesc": "Veterans Guardianship"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "VP",
+        "CaseTypeDesc": "VA Guardianship Person & Property"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "RC",
+        "CaseTypeDesc": "Received Certified Copies"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "RP",
+        "CaseTypeDesc": "Pet for Risk Protection Order- FS790.401"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "EV",
+        "CaseTypeDesc": "Exploitation of Vulnerable Adult"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "BT",
+        "CaseTypeDesc": "Blood Test Screening"
+    },
+    {
+        "CourtTypeCode": "PR",
+        "CourtTypeDesc": "Probate",
+        "CaseTypeCode": "WFD",
+        "CaseTypeDesc": "Weapons & Firearms Disabilities under F.S 790.065"
+    },
+    {
+        "CourtTypeCode": "FEL",
+        "CourtTypeDesc": "Felony",
+        "CaseTypeCode": "CCF",
+        "CaseTypeDesc": "Career Criminal Felony"
+    },
+    {
+        "CourtTypeCode": "FEL",
+        "CourtTypeDesc": "Felony",
+        "CaseTypeCode": "DRUG",
+        "CaseTypeDesc": "Drug Court"
+    },
+    {
+        "CourtTypeCode": "FEL",
+        "CourtTypeDesc": "Felony",
+        "CaseTypeCode": "DVI",
+        "CaseTypeDesc": "Domestic Violence"
+    },
+    {
+        "CourtTypeCode": "FEL",
+        "CourtTypeDesc": "Felony",
+        "CaseTypeCode": "FEL1",
+        "CaseTypeDesc": "1st Degree Felony"
+    },
+    {
+        "CourtTypeCode": "FEL",
+        "CourtTypeDesc": "Felony",
+        "CaseTypeCode": "FEL2",
+        "CaseTypeDesc": "2nd Degree Felony"
+    },
+    {
+        "CourtTypeCode": "FEL",
+        "CourtTypeDesc": "Felony",
+        "CaseTypeCode": "FEL3",
+        "CaseTypeDesc": "3rd Degree Felony"
+    },
+    {
+        "CourtTypeCode": "FEL",
+        "CourtTypeDesc": "Felony",
+        "CaseTypeCode": "FELH",
+        "CaseTypeDesc": "Capital Homicide"
+    },
+    {
+        "CourtTypeCode": "FEL",
+        "CourtTypeDesc": "Felony",
+        "CaseTypeCode": "FELL",
+        "CaseTypeDesc": "Capital Life"
+    },
+    {
+        "CourtTypeCode": "FEL",
+        "CourtTypeDesc": "Felony",
+        "CaseTypeCode": "FELS",
+        "CaseTypeDesc": "Capital Sex Felony"
+    },
+    {
+        "CourtTypeCode": "FEL",
+        "CourtTypeDesc": "Felony",
+        "CaseTypeCode": "MNTL",
+        "CaseTypeDesc": "Mental Health Court Felony"
+    },
+    {
+        "CourtTypeCode": "FEL",
+        "CourtTypeDesc": "Felony",
+        "CaseTypeCode": "FEL",
+        "CaseTypeDesc": "Felony"
+    },
+    {
+        "CourtTypeCode": "TM",
+        "CourtTypeDesc": "Traffic and Misdemeanor",
+        "CaseTypeCode": "CCO",
+        "CaseTypeDesc": "County Ordinance"
+    },
+    {
+        "CourtTypeCode": "TM",
+        "CourtTypeDesc": "Traffic and Misdemeanor",
+        "CaseTypeCode": "CT",
+        "CaseTypeDesc": "Contempt of Court"
+    },
+    {
+        "CourtTypeCode": "TM",
+        "CourtTypeDesc": "Traffic and Misdemeanor",
+        "CaseTypeCode": "MM",
+        "CaseTypeDesc": "Misdemeanor"
+    },
+    {
+        "CourtTypeCode": "TM",
+        "CourtTypeDesc": "Traffic and Misdemeanor",
+        "CaseTypeCode": "MO",
+        "CaseTypeDesc": "Municipal Ordinance"
+    },
+    {
+        "CourtTypeCode": "TM",
+        "CourtTypeDesc": "Traffic and Misdemeanor",
+        "CaseTypeCode": "MS",
+        "CaseTypeDesc": "Search Warrant Misdemeanor"
+    },
+    {
+        "CourtTypeCode": "TM",
+        "CourtTypeDesc": "Traffic and Misdemeanor",
+        "CaseTypeCode": "MU",
+        "CaseTypeDesc": "Misdemeanor *"
+    },
+    {
+        "CourtTypeCode": "TM",
+        "CourtTypeDesc": "Traffic and Misdemeanor",
+        "CaseTypeCode": "MV",
+        "CaseTypeDesc": "Domestic Violence"
+    },
+    {
+        "CourtTypeCode": "TM",
+        "CourtTypeDesc": "Traffic and Misdemeanor",
+        "CaseTypeCode": "NI",
+        "CaseTypeDesc": "Other Infractions"
+    },
+    {
+        "CourtTypeCode": "TM",
+        "CourtTypeDesc": "Traffic and Misdemeanor",
+        "CaseTypeCode": "TC",
+        "CaseTypeDesc": "Traffic Criminal"
+    },
+    {
+        "CourtTypeCode": "TM",
+        "CourtTypeDesc": "Traffic and Misdemeanor",
+        "CaseTypeCode": "TI",
+        "CaseTypeDesc": "Traffic Infractions"
+    },
+    {
+        "CourtTypeCode": "TM",
+        "CourtTypeDesc": "Traffic and Misdemeanor",
+        "CaseTypeCode": "TIM",
+        "CaseTypeDesc": "Traffic Infraction Mandatory"
+    },
+    {
+        "CourtTypeCode": "TM",
+        "CourtTypeDesc": "Traffic and Misdemeanor",
+        "CaseTypeCode": "APP",
+        "CaseTypeDesc": "Appeals Criminal"
+    },
+    {
+        "CourtTypeCode": "PP",
+        "CourtTypeDesc": "Parking and Permitting",
+        "CaseTypeCode": "ACR",
+        "CaseTypeDesc": "Animal Control"
+    },
+    {
+        "CourtTypeCode": "PP",
+        "CourtTypeDesc": "Parking and Permitting",
+        "CaseTypeCode": "BCC",
+        "CaseTypeDesc": "Broward Code Compliance"
+    },
+    {
+        "CourtTypeCode": "PP",
+        "CourtTypeDesc": "Parking and Permitting",
+        "CaseTypeCode": "PARK",
+        "CaseTypeDesc": "Parking Violation"
+    },
+    {
+        "CourtTypeCode": "PP",
+        "CourtTypeDesc": "Parking and Permitting",
+        "CaseTypeCode": "TX",
+        "CaseTypeDesc": "Taxi-Chauffer-Permits"
+    },
+    {
+        "CourtTypeCode": "PP",
+        "CourtTypeDesc": "Parking and Permitting",
+        "CaseTypeCode": "CE",
+        "CaseTypeDesc": "Code Enforcement"
+    }
+]

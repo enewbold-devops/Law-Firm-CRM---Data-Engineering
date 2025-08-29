@@ -1,0 +1,62 @@
+[
+  {
+    "Label":"Open",
+    "Value":708650000
+  },
+  {
+    "Label":"Closed",
+    "Value":708650001
+  },
+  {
+    "Label":"Pending - Probation",
+    "Value":708650002
+  },
+  {
+    "Label":"Pending - VOP",
+    "Value":708650003
+  },
+  {
+    "Label":"Open - Sentence Modification",
+    "Value":708650006
+  },
+  {
+    "Label":"Disposed - Sentenced",
+    "Value":708650004
+  },
+  {
+    "Label":"Disposed - Probation",
+    "Value":708650005
+  },
+  {
+    "Label":"Closed - Acquitted",
+    "Value":708650007
+  },
+  {
+    "Label":"Closed - Sentenced",
+    "Value":708650008
+  },
+  {
+    "Label":"Pending - Retainer",
+    "Value":708650009
+  },
+  {
+    "Label":"Pending - Claim Entry",
+    "Value":708650010
+  },
+  {
+    "Label":"Pending - Clerk eFile",
+    "Value":708650011
+  },
+  {
+    "Label":"Claim Settled",
+    "Value":708650012
+  },
+  {
+    "Label":"Claim Denied",
+    "Value":708650013
+  },
+  {
+    "Label":"Claim Pending",
+    "Value":708650014
+  }
+]

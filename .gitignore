@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+
+.env
+
+__blobstorage__/
+__pycache__/
+__queuestorage__/
+__azurite_*
