@@ -2,11 +2,13 @@ import os
 import io
 from azure.identity import DefaultAzureCredential
 from azure.storage.blob import BlobServiceClient
+from pathlib import Path
 from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).resolve().parents[2] / ".env", override=True)
+
 import pandas as pd
 
-
-load_dotenv(override=True)
 
 # Acquire a credential object
 # https://learn.microsoft.com/en-us/azure/developer/python/sdk/authentication-local-development-service-principal?tabs=azure-cli

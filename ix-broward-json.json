@@ -1,0 +1,143 @@
+{
+  "name": "ix-broward-json",
+  "dataSourceName": "ds-broward-json",
+  "targetIndexName": "broward-cases-2024",
+  "parameters": {
+    "configuration": {
+      "parsingMode": "json",
+      "allowSkillsetToReadFileData": false
+    }
+  },
+  "fieldMappings": [
+    { "sourceFieldName": "/Case_Number", "targetFieldName": "Case_Number" },
+    {
+      "sourceFieldName": "/State_Reporting_Number",
+      "targetFieldName": "State_Reporting_Number"
+    },
+    { "sourceFieldName": "/Caption", "targetFieldName": "Caption" },
+    { "sourceFieldName": "/Case_Type", "targetFieldName": "Case_Type" },
+    {
+      "sourceFieldName": "/Case_Type_Code",
+      "targetFieldName": "Case_Type_Code"
+    },
+    { "sourceFieldName": "/Court_Type", "targetFieldName": "Court_Type" },
+    {
+      "sourceFieldName": "/Court_Type_Code",
+      "targetFieldName": "Court_Type_Code"
+    },
+    { "sourceFieldName": "/Filed_Date", "targetFieldName": "Filed_Date" },
+    { "sourceFieldName": "/Created_Date", "targetFieldName": "Created_Date" },
+    {
+      "sourceFieldName": "/Disposition_Code",
+      "targetFieldName": "Disposition_Code"
+    },
+    {
+      "sourceFieldName": "/Disposition_Date",
+      "targetFieldName": "Disposition_Date"
+    },
+    {
+      "sourceFieldName": "/Disposition_Status",
+      "targetFieldName": "Disposition_Status"
+    },
+    {
+      "sourceFieldName": "/Court_Location",
+      "targetFieldName": "Court_Location"
+    },
+    {
+      "sourceFieldName": "/Magistrate_Name",
+      "targetFieldName": "Magistrate_Name"
+    },
+    { "sourceFieldName": "/Judge_Name", "targetFieldName": "Judge_Name" },
+    { "sourceFieldName": "/BCCN", "targetFieldName": "BCCN" },
+
+    {
+      "sourceFieldName": "/Charges/*/Charge_Number",
+      "targetFieldName": "Charges/Charge_Number"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Offense_Date",
+      "targetFieldName": "Charges/Offense_Date"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Current_Offense_Statute",
+      "targetFieldName": "Charges/Current_Offense_Statute"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Current_Offense_Degree",
+      "targetFieldName": "Charges/Current_Offense_Degree"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Current_Offense_Description",
+      "targetFieldName": "Charges/Current_Offense_Description"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Filed_Date",
+      "targetFieldName": "Charges/Filed_Date"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Filing_Type",
+      "targetFieldName": "Charges/Filing_Type"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Filing_Agency",
+      "targetFieldName": "Charges/Filing_Agency"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Original_Offense_Statute",
+      "targetFieldName": "Charges/Original_Offense_Statute"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Original_Offense_Degree",
+      "targetFieldName": "Charges/Original_Offense_Degree"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Original_Offense_Description",
+      "targetFieldName": "Charges/Original_Offense_Description"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Citation_Number",
+      "targetFieldName": "Charges/Citation_Number"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Citation_Speed_Amount",
+      "targetFieldName": "Charges/Citation_Speed_Amount"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Citation_Posted_Amount",
+      "targetFieldName": "Charges/Citation_Posted_Amount"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Citation_Vehicle_License_Number",
+      "targetFieldName": "Charges/Citation_Vehicle_License_Number"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Citation_Vehicle_License_State",
+      "targetFieldName": "Charges/Citation_Vehicle_License_State"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Citation_Vehicle_Year",
+      "targetFieldName": "Charges/Citation_Vehicle_Year"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Citation_Vehicle_Model",
+      "targetFieldName": "Charges/Citation_Vehicle_Model"
+    },
+
+    {
+      "sourceFieldName": "/Charges/*/Dispositions/*/Offense_Date",
+      "targetFieldName": "Charges/Dispositions/Offense_Date"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Dispositions/*/Plea_Summary",
+      "targetFieldName": "Charges/Dispositions/Plea_Summary"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Dispositions/*/Disposition_Summary",
+      "targetFieldName": "Charges/Dispositions/Disposition_Summary"
+    },
+    {
+      "sourceFieldName": "/Charges/*/Dispositions/*/Sentence_Summary",
+      "targetFieldName": "Charges/Dispositions/Sentence_Summary"
+    }
+  ]
+}

@@ -4,15 +4,15 @@ from datetime import datetime
 import pandas as pd
 import requests as api
 from io import StringIO
+from pathlib import Path
 from dotenv import load_dotenv
 
-import CaseDataLake as cl
-
-
-load_dotenv(override=True)
+load_dotenv(Path(__file__).resolve().parents[2] / ".env", override=True)
 
 broward_auth_key = os.getenv("BROWARD_CLERK_APIKEY")
 broward_clerk_url = os.getenv("BROWARD_CLERK_URL")
+
+import pymodules.CaseDataLake as cl
 
 def apiClosedCases(courttype, casetype, startDate, endDate) -> pd.DataFrame:
     '''
@@ -20,6 +20,7 @@ def apiClosedCases(courttype, casetype, startDate, endDate) -> pd.DataFrame:
     @startDate & @endDate: 
     #Provide a date range with maximum of 31 days in the current month.
     '''
+
     url = f"{broward_clerk_url}/search_cases_filed.json"
     params = {
         "auth_key": broward_auth_key,
@@ -36,6 +37,7 @@ def apiClosedCases(courttype, casetype, startDate, endDate) -> pd.DataFrame:
 
 
 def apiOpenCases(courttype, casetype, startDate, endDate) -> pd.DataFrame:
+
     url = f"{broward_clerk_url}/search_cases_filed.json"
     params = {
         "auth_key": broward_auth_key,
@@ -68,6 +70,7 @@ def apiCasesByAtty(partyname, courttype, disposition) -> dict:
 
 
 def apiChargeData(caseNo) -> list:
+
     url= f"{broward_clerk_url}/case/{caseNo}/charges.json"
     params={
         "auth_key": broward_auth_key
@@ -78,8 +81,23 @@ def apiChargeData(caseNo) -> list:
 
     return chargeData["ChargeList"]
 
+def apiDispositionData(caseNo) -> dict:
+
+    url= f"{broward_clerk_url}/case/{caseNo}/crim_dispositions.json"
+    params={
+        "auth_key": broward_auth_key
+    }
+
+    response = api.get(url, params)
+    dispositionData = response.json()
+
+    return dispositionData
+
 
 def apiEventData(caseNo):
+    broward_auth_key = os.getenv("BROWARD_CLERK_APIKEY")
+    broward_clerk_url = os.getenv("BROWARD_CLERK_URL")
+
     url= f"{broward_clerk_url}/case/{caseNo}/events_and_documents.json"
     params={
         "auth_key": broward_auth_key

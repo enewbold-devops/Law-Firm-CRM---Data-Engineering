@@ -1,0 +1,27 @@
+{
+  "@odata.context": "https://enewbold-searchai.search.windows.net/$metadata#indexers/$entity",
+  "@odata.etag": "\"0x8DDE8669544C150\"",
+  "name": "indexer-1756589314945",
+  "description": null,
+  "dataSourceName": "ds-broward-json",
+  "skillsetName": "sk-broward-json-vectorize",
+  "targetIndexName": "broward-cases-2024",
+  "disabled": null,
+  "schedule": {
+    "interval": "P1D",
+    "startTime": "2025-08-30T21:29:05.515Z"
+  },
+  "parameters": {
+    "batchSize": null,
+    "maxFailedItems": null,
+    "maxFailedItemsPerBatch": null,
+    "configuration": {
+      "allowSkillsetToReadFileData": true,
+      "parsingMode": "json"
+    }
+  },
+  "fieldMappings": [],
+  "outputFieldMappings": [],
+  "cache": null,
+  "encryptionKey": null
+}

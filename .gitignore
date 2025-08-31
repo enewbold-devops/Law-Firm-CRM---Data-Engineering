@@ -3,7 +3,13 @@ __pycache__/
 
 
 .env
-
+.venv/
+excelsource/
+csvsource/
+entitysource/
+jsonsource/
+docxsource/
+choices/
 __blobstorage__/
 __pycache__/
 __queuestorage__/
