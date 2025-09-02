@@ -1,0 +1,37 @@
+{
+  "name": "skillset-broward-cases-01",
+  "description": "Flatten Charges and nested Dispositions (JSON blobs) into string collections.",
+  "skills": [
+    {
+      "name": "#compose-full-text",
+      "@odata.type": "#Microsoft.Skills.Text.MergeSkill",
+      "context": "/document/content",
+      "description": "Combine charges and dispositions into a single text block.",
+      "inputs": [
+        { "name": "text", "source": "/document/contentCharges" },
+        {
+          "name": "itemsToInsert",
+          "source": "/document/contentDispositions"
+        }
+      ],
+      "outputs": [{ "name": "mergedText", "targetName": "full_text" }],
+      "insertPreTag": " \n ",
+      "insertPostTag": " \n "
+    },
+    {
+      "@odata.type": "#Microsoft.Skills.Text.AzureOpenAIEmbeddingSkill",
+      "name": "#aoai-embed",
+      "description": "Generate embeddings for combined text",
+      "context": "/document/content",
+      "inputs": [
+        { "name": "text", "source": "/document/full_text/mergedText" }
+      ],
+      "outputs": [{ "name": "embedding", "targetName": "contentVectorTmp" }],
+      "resourceUri": "",
+      "apiKey": "",
+      "deploymentId": "text-embedding-ada-002",
+      "modelName": "text-embedding-ada-002",
+      "dimensions": 1536
+    }
+  ]
+}

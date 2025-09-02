@@ -1,0 +1,23 @@
+{
+  "name": "indexer-broward-cases-01",
+  "dataSourceName": "ds-broward-json",
+  "targetIndexName": "index-broward-cases-01",
+  "skillsetName": "skillset-broward-cases-01",
+  "parameters": {
+    "configuration": {
+      "parsingMode": "json",
+      "dataToExtract": "contentAndMetadata",
+      "allowSkillsetToReadFileData": true,
+      "failOnUnsupportedContentType": false,
+      "failOnUnprocessableDocument": false,
+      "imageAction": "none"
+    }
+  },
+  "fieldMappings": [],
+  "outputFieldMappings": [
+    {
+      "sourceFieldName": "/document/content/contentVectorTmp",
+      "targetFieldName": "contentVector"
+    }
+  ]
+}
