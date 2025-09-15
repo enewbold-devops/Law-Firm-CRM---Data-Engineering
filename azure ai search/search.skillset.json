@@ -5,7 +5,7 @@
     {
       "name": "#compose-full-text",
       "@odata.type": "#Microsoft.Skills.Text.MergeSkill",
-      "context": "/document/content",
+      "context": "/document",
       "description": "Combine charges and dispositions into a single text block.",
       "inputs": [
         { "name": "text", "source": "/document/contentCharges" },
@@ -22,13 +22,11 @@
       "@odata.type": "#Microsoft.Skills.Text.AzureOpenAIEmbeddingSkill",
       "name": "#aoai-embed",
       "description": "Generate embeddings for combined text",
-      "context": "/document/content",
-      "inputs": [
-        { "name": "text", "source": "/document/full_text/mergedText" }
-      ],
+      "context": "/document/full_text",
+      "inputs": [{ "name": "text", "source": "/document/full_text" }],
       "outputs": [{ "name": "embedding", "targetName": "contentVectorTmp" }],
-      "resourceUri": "",
-      "apiKey": "",
+      "resourceUri": "https://{{AZURE_OPENAI_ENDPOINT}}.openai.azure.com/",
+      "apiKey": "{{AZURE_OPENAI_API_KEY}}",
       "deploymentId": "text-embedding-ada-002",
       "modelName": "text-embedding-ada-002",
       "dimensions": 1536

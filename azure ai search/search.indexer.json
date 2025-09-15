@@ -16,7 +16,7 @@
   "fieldMappings": [],
   "outputFieldMappings": [
     {
-      "sourceFieldName": "/document/content/contentVectorTmp",
+      "sourceFieldName": "/document/full_text/contentVectorTmp",
       "targetFieldName": "contentVector"
     }
   ]

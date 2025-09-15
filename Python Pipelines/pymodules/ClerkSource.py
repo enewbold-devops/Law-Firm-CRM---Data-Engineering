@@ -35,7 +35,6 @@ def apiClosedCases(courttype, casetype, startDate, endDate) -> pd.DataFrame:
 
     return case_df
 
-
 def apiOpenCases(courttype, casetype, startDate, endDate) -> pd.DataFrame:
 
     url = f"{broward_clerk_url}/search_cases_filed.json"
@@ -94,19 +93,35 @@ def apiDispositionData(caseNo) -> dict:
     return dispositionData
 
 
-def apiEventData(caseNo):
+def apiEventData(caseNo) -> list | None:
     broward_auth_key = os.getenv("BROWARD_CLERK_APIKEY")
     broward_clerk_url = os.getenv("BROWARD_CLERK_URL")
 
-    url= f"{broward_clerk_url}/case/{caseNo}/events_and_documents.json"
-    params={
-        "auth_key": broward_auth_key
-    }
+    url = f"{broward_clerk_url}/case/{caseNo}/events_and_documents.json"
+    params = {"auth_key": broward_auth_key}
 
     response = api.get(url, params)
     eventData = response.json()
 
-    return eventData["EventList"]
+    if eventData is None or "EventList" not in eventData.keys():
+        return None
+    else:
+        return eventData["EventList"]
+    
+def apiPartyData(caseNo) -> list | None:
+    broward_auth_key = os.getenv("BROWARD_CLERK_APIKEY")
+    broward_clerk_url = os.getenv("BROWARD_CLERK_URL")
+
+    url = f"{broward_clerk_url}/case/{caseNo}/parties.json"
+    params = {"auth_key": broward_auth_key}
+
+    response = api.get(url, params)
+    partyData = response.json()
+
+    if partyData is None or "PartyList" not in partyData.keys():
+        return None
+    else:
+        return partyData["PartyList"]
 
 
 
