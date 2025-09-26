@@ -1,0 +1,23 @@
+{
+  "name": "indexer-broward-parties-01",
+  "dataSourceName": "ds-broward-parties-json",
+  "targetIndexName": "index-broward-parties-01",
+  "skillsetName": "skillset-broward-parties-01",
+  "parameters": {
+    "configuration": {
+      "parsingMode": "json",
+      "dataToExtract": "contentAndMetadata",
+      "allowSkillsetToReadFileData": true,
+      "failOnUnsupportedContentType": false,
+      "failOnUnprocessableDocument": false,
+      "imageAction": "none"
+    }
+  },
+  "fieldMappings": [],
+  "outputFieldMappings": [
+    {
+      "sourceFieldName": "/document/contentPartiesVectorTmp",
+      "targetFieldName": "contentPartiesVector"
+    }
+  ]
+}

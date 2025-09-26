@@ -1,0 +1,21 @@
+{
+  "name": "skillset-broward-events-01",
+  "description": "Flatten Charges and nested Dispositions (JSON blobs) into string collections.",
+  "skills": [
+    {
+      "@odata.type": "#Microsoft.Skills.Text.AzureOpenAIEmbeddingSkill",
+      "name": "#aoai-embed",
+      "description": "Generate embeddings for combined text",
+      "context": "/document",
+      "inputs": [{ "name": "text", "source": "/document/contentEvents" }],
+      "outputs": [
+        { "name": "embedding", "targetName": "contentEventsVectorTmp" }
+      ],
+      "resourceUri": "https://enewbold-azure-openai-01.openai.azure.com/",
+      "apiKey": "{{AZURE_OPENAI_API_KEY}}",
+      "deploymentId": "text-embedding-ada-002",
+      "modelName": "text-embedding-ada-002",
+      "dimensions": 1536
+    }
+  ]
+}

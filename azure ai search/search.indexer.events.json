@@ -1,0 +1,23 @@
+{
+  "name": "indexer-broward-events-01",
+  "dataSourceName": "ds-broward-events-json",
+  "targetIndexName": "index-broward-events-01",
+  "skillsetName": "skillset-broward-events-01",
+  "parameters": {
+    "configuration": {
+      "parsingMode": "json",
+      "dataToExtract": "contentAndMetadata",
+      "allowSkillsetToReadFileData": true,
+      "failOnUnsupportedContentType": false,
+      "failOnUnprocessableDocument": false,
+      "imageAction": "none"
+    }
+  },
+  "fieldMappings": [],
+  "outputFieldMappings": [
+    {
+      "sourceFieldName": "/document/contentEventsVectorTmp",
+      "targetFieldName": "contentEventsVector"
+    }
+  ]
+}
