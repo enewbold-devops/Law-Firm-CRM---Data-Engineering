@@ -48,5 +48,59 @@ class CaseDeltaLake:
             print(f"Error writing Delta Bronze table: {e}")
             raise
 
+    def read_delta_table(spark: SparkSession, table_name: str, db_name: str) -> pyspark.sql.DataFrame:
+        """
+        Read a Delta table from the specified database.
+        """
+        try:
+            full_table_name = f"{db_name}.{table_name}"
+            df = spark.read.format("delta").table(full_table_name)
+            return df
+        except Exception as e:
+            print(f"Error reading Delta table {full_table_name}: {e}")
+            raise
+
+    def query_delta_table(self, bronze_table_name: str, spark: SparkSession, query: str) -> pyspark.sql.DataFrame:
+        """
+        Execute a Spark SQL query against Delta tables in blob storage and return the resulting DataFrame.
+        """
+        try:
+            delta_table_path = f"abfss://{self.bronze_db}@{self._blobacct}.dfs.core.windows.net/tables/{bronze_table_name}"
+
+            bronze_table_name = "bronze_table"
+
+            spark.sql(f"DROP TABLE IF EXISTS {bronze_table_name}")
+            spark.sql(f"CREATE TABLE {bronze_table_name} USING DELTA LOCATION '{delta_table_path}'")
+
+            spark.sql(f"DESCRIBE TABLE {bronze_table_name}").show()
+            # Now query only the records you need using Spark SQL
+            result_df = spark.sql("SELECT * FROM bronze_table WHERE <your_filter_condition> LIMIT 10")
+
+            df = spark.sql(query)
+            return df
+        except Exception as e:
+            print(f"Error executing query on Delta tables: {e}")
+            raise
+
+    def delta_table_schema(self, bronze_table_name: str, spark: SparkSession) -> pyspark.sql.DataFrame:
+        """
+        Execute a Spark SQL query against Delta tables in blob storage and return the resulting DataFrame.
+        """
+        try:
+            delta_table_path = f"abfss://{self.bronze_db}@{self._blobacct}.dfs.core.windows.net/tables/{bronze_table_name}"
+
+            spark.sql(f"DROP TABLE IF EXISTS {bronze_table_name}")
+            spark.sql(f"CREATE TABLE {bronze_table_name} USING DELTA LOCATION '{delta_table_path}'")
+
+            spark.sql(f"DESCRIBE TABLE {bronze_table_name}").show()
+            # Now query only the records you need using Spark SQL
+            result_df = spark.sql(f"SELECT * FROM {bronze_table_name}")
+
+            return result_df
+        
+        except Exception as e:
+            print(f"Error executing query on Delta tables: {e}")
+            raise
+
 
         
