@@ -1,5 +1,5 @@
 {
-  "name": "attorney-judge-charge-index-2024",
+  "name": "attorney-judge-charge-ndjson-index-2024",
   "fields": [
     {
       "name": "id",
@@ -9,22 +9,6 @@
       "filterable": true,
       "sortable": true,
       "facetable": false
-    },
-    {
-      "name": "content",
-      "type": "Edm.String",
-      "searchable": true,
-      "filterable": false,
-      "sortable": false,
-      "facetable": false,
-      "analyzer": "standard.lucene"
-    },
-    {
-      "name": "contentVector",
-      "type": "Collection(Edm.Single)",
-      "searchable": true,
-      "dimensions": 1536,
-      "vectorSearchConfiguration": "vector-config"
     },
     {
       "name": "charge_type",
@@ -43,27 +27,11 @@
       "facetable": true
     },
     {
-      "name": "attorney_name",
-      "type": "Edm.String",
-      "searchable": true,
-      "filterable": true,
-      "sortable": false,
-      "facetable": true
-    },
-    {
       "name": "judge_name",
       "type": "Edm.String",
       "searchable": true,
       "filterable": true,
       "sortable": false,
-      "facetable": true
-    },
-    {
-      "name": "judge_name",
-      "type": "Edm.String",
-      "searchable": false,
-      "filterable": true,
-      "sortable": true,
       "facetable": true
     },
     {
@@ -83,93 +51,128 @@
       "facetable": true
     },
     {
-      "name": "statute",
-      "type": "Edm.String",
+      "name": "charges",
+      "type": "Edm.Int32",
       "searchable": false,
       "filterable": true,
       "sortable": true,
       "facetable": true
     },
     {
-      "name": "charge_type",
-      "type": "Edm.String",
+      "name": "guilty_rate",
+      "type": "Edm.Double",
       "searchable": false,
       "filterable": true,
       "sortable": true,
-      "facetable": true
+      "facetable": false
     },
     {
-      "name": "judge_name",
-      "type": "Edm.String",
+      "name": "not_guilty_rate",
+      "type": "Edm.Double",
       "searchable": false,
       "filterable": true,
-      "sortable": false,
-      "facetable": true
+      "sortable": true,
+      "facetable": false
     },
     {
-      "name": "attorney_name",
-      "type": "Edm.String",
+      "name": "dismissed_rate",
+      "type": "Edm.Double",
       "searchable": false,
       "filterable": true,
-      "sortable": false,
-      "facetable": true
+      "sortable": true,
+      "facetable": false
     },
     {
-      "name": "statute",
-      "type": "Edm.String",
+      "name": "nolle_rate",
+      "type": "Edm.Double",
       "searchable": false,
       "filterable": true,
-      "sortable": false,
-      "facetable": true
+      "sortable": true,
+      "facetable": false
     },
     {
-      "name": "charge_type",
-      "type": "Edm.String",
+      "name": "withheld_rate",
+      "type": "Edm.Double",
       "searchable": false,
       "filterable": true,
+      "sortable": true,
+      "facetable": false
+    },
+    {
+      "name": "plea_rate",
+      "type": "Edm.Double",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": false
+    },
+
+    {
+      "name": "content",
+      "type": "Edm.String",
+      "searchable": true,
+      "filterable": false,
       "sortable": false,
-      "facetable": true
+      "facetable": false,
+      "analyzer": "standard.lucene"
+    },
+    {
+      "name": "contentVector",
+      "type": "Collection(Edm.Single)",
+      "searchable": true,
+      "dimensions": 1536,
+      "vectorSearchProfile": "vector-profile"
     }
   ],
-  "vectorSearch": {
-    "profile": [
-      {
-        "name": "vector-profile",
-        "algorithm": "hnsw"
-      }
-    ],
-    "algorithms": [
-      {
-        "name": "hnsw",
-        "kind": "hnsw",
-        "parameters": {
-          "m": 4,
-          "efConstruction": 400,
-          "efSearch": 40,
-          "metric": "cosine"
-        }
-      }
-    ],
-    "configurations": [
-      {
-        "name": "vector-config",
-        "kind": "electric"
-      }
-    ]
-  },
   "semantic": {
     "configurations": [
       {
         "name": "semantic-config",
+        "flightingOptIn": false,
+        "rankingOrder": "BoostedRerankerScore",
         "prioritizedFields": {
           "titleField": {
             "fieldName": "id"
           },
-          "contentFields": [
+          "prioritizedContentFields": [
             {
               "fieldName": "content"
             }
-          ]
+          ],
+          "prioritizedKeywordsFields": []
+        }
+      }
+    ]
+  },
+  "vectorSearch": {
+    "profiles": [
+      {
+        "name": "vector-profile",
+        "algorithm": "hnsw-std",
+        "vectorizer": "aoai-embed"
+      }
+    ],
+    "algorithms": [
+      {
+        "name": "hnsw-std",
+        "kind": "hnsw",
+        "hnswParameters": {
+          "metric": "cosine",
+          "m": 4,
+          "efConstruction": 400,
+          "efSearch": 500
+        }
+      }
+    ],
+    "vectorizers": [
+      {
+        "name": "aoai-embed",
+        "kind": "azureOpenAI",
+        "azureOpenAIParameters": {
+          "resourceUri": "https://enewbold-azure-openai-01.openai.azure.com/",
+          "deploymentId": "text-embedding-ada-002",
+          "apiKey": "E6TlmVy94S6DO7UU4nfq6TamW9lxy3sGd9ta5d80C0jOkdR5IwAFJQQJ99BHACYeBjFXJ3w3AAABACOGSCez",
+          "modelName": "text-embedding-ada-002"
         }
       }
     ]

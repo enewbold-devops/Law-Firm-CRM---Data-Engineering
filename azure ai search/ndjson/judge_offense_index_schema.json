@@ -1,5 +1,5 @@
 {
-  "name": "judge-offense-index-2024",
+  "name": "judge-offense-ndjson-index-2024",
   "fields": [
     {
       "name": "id",
@@ -24,7 +24,7 @@
       "type": "Collection(Edm.Single)",
       "searchable": true,
       "dimensions": 1536,
-      "vectorSearchConfiguration": "vector-config"
+      "vectorSearchProfile": "vector-profile"
     },
     {
       "name": "offense_description",
@@ -51,77 +51,135 @@
       "facetable": true
     },
     {
-      "name": "judge_name",
-      "type": "Edm.String",
+      "name": "total_charges",
+      "type": "Edm.Int32",
       "searchable": false,
       "filterable": true,
       "sortable": true,
       "facetable": true
     },
     {
-      "name": "statute",
-      "type": "Edm.String",
+      "name": "total_cases",
+      "type": "Edm.Int32",
       "searchable": false,
       "filterable": true,
       "sortable": true,
       "facetable": true
     },
     {
-      "name": "judge_name",
-      "type": "Edm.String",
+      "name": "convictions",
+      "type": "Edm.Int32",
       "searchable": false,
       "filterable": true,
-      "sortable": false,
+      "sortable": true,
       "facetable": true
     },
     {
-      "name": "statute",
-      "type": "Edm.String",
+      "name": "dismissals",
+      "type": "Edm.Int32",
       "searchable": false,
       "filterable": true,
-      "sortable": false,
+      "sortable": true,
+      "facetable": true
+    },
+    {
+      "name": "withhelds",
+      "type": "Edm.Int32",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true
+    },
+    {
+      "name": "acquittals",
+      "type": "Edm.Int32",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true
+    },
+    {
+      "name": "conviction_rate",
+      "type": "Edm.Double",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true
+    },
+    {
+      "name": "dismissal_rate",
+      "type": "Edm.Double",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true
+    },
+    {
+      "name": "withheld_rate",
+      "type": "Edm.Double",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
+      "facetable": true
+    },
+    {
+      "name": "acquittal_rate",
+      "type": "Edm.Double",
+      "searchable": false,
+      "filterable": true,
+      "sortable": true,
       "facetable": true
     }
   ],
-  "vectorSearch": {
-    "profile": [
-      {
-        "name": "vector-profile",
-        "algorithm": "hnsw"
-      }
-    ],
-    "algorithms": [
-      {
-        "name": "hnsw",
-        "kind": "hnsw",
-        "parameters": {
-          "m": 4,
-          "efConstruction": 400,
-          "efSearch": 40,
-          "metric": "cosine"
-        }
-      }
-    ],
-    "configurations": [
-      {
-        "name": "vector-config",
-        "kind": "electric"
-      }
-    ]
-  },
   "semantic": {
     "configurations": [
       {
         "name": "semantic-config",
+        "flightingOptIn": false,
+        "rankingOrder": "BoostedRerankerScore",
         "prioritizedFields": {
           "titleField": {
             "fieldName": "id"
           },
-          "contentFields": [
+          "prioritizedContentFields": [
             {
               "fieldName": "content"
             }
-          ]
+          ],
+          "prioritizedKeywordsFields": []
+        }
+      }
+    ]
+  },
+  "vectorSearch": {
+    "profiles": [
+      {
+        "name": "vector-profile",
+        "algorithm": "hnsw-std",
+        "vectorizer": "aoai-embed"
+      }
+    ],
+    "algorithms": [
+      {
+        "name": "hnsw-std",
+        "kind": "hnsw",
+        "hnswParameters": {
+          "metric": "cosine",
+          "m": 4,
+          "efConstruction": 400,
+          "efSearch": 500
+        }
+      }
+    ],
+    "vectorizers": [
+      {
+        "name": "aoai-embed",
+        "kind": "azureOpenAI",
+        "azureOpenAIParameters": {
+          "resourceUri": "https://enewbold-azure-openai-01.openai.azure.com/",
+          "deploymentId": "text-embedding-ada-002",
+          "apiKey": "E6TlmVy94S6DO7UU4nfq6TamW9lxy3sGd9ta5d80C0jOkdR5IwAFJQQJ99BHACYeBjFXJ3w3AAABACOGSCez",
+          "modelName": "text-embedding-ada-002"
         }
       }
     ]

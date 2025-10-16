@@ -1,0 +1,19 @@
+{
+  "name": "broward-ndjson-2024-skillset",
+  "description": "Vectorize Flatten Broward Case(NDJSON blobs) into string collections.",
+  "skills": [
+    {
+      "@odata.type": "#Microsoft.Skills.Text.AzureOpenAIEmbeddingSkill",
+      "name": "#aoai-embed",
+      "description": "Generate embeddings for combined text",
+      "context": "/document/content",
+      "inputs": [{ "name": "text", "source": "/document/content" }],
+      "outputs": [{ "name": "embedding", "targetName": "contentVectorTmp" }],
+      "resourceUri": "https://enewbold-azure-openai-01.openai.azure.com/",
+      "apiKey": "E6TlmVy94S6DO7UU4nfq6TamW9lxy3sGd9ta5d80C0jOkdR5IwAFJQQJ99BHACYeBjFXJ3w3AAABACOGSCez",
+      "deploymentId": "text-embedding-ada-002",
+      "modelName": "text-embedding-ada-002",
+      "dimensions": 1536
+    }
+  ]
+}

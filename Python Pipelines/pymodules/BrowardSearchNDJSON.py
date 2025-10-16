@@ -23,7 +23,7 @@ def make_case_docs(cases: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         for c in j.get("cases", []):
             case_no = c.get("Case_Number") or ""
             ch_no = str(c.get("Charge_Number") or "0")
-            key = f"{case_no}#{ch_no}" if case_no else hashlib.md5(json.dumps(c, sort_keys=True).encode()).hexdigest()
+            key = f"{case_no}_{ch_no}" if case_no else hashlib.md5(json.dumps(c, sort_keys=True).encode()).hexdigest()
             doc = {
                 "id": key,
                 "case_number": case_no,
