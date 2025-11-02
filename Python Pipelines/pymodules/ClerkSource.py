@@ -14,20 +14,20 @@ broward_clerk_url = os.getenv("BROWARD_CLERK_URL")
 
 import pymodules.CaseDataLake as cl
 
-def apiClosedCases(courttype, casetype, startDate, endDate) -> pd.DataFrame:
+def apiClosedCases(courttype: str, startDate: str, endDate: str, cnt: int) -> pd.DataFrame:
     '''
-    Method to get all closed cases.
+    Method to get all closed cases by disposition.
     @startDate & @endDate: 
-    #Provide a date range with maximum of 31 days in the current month.
+    #Provide a date range with maximum of 31 days in the current month when a hearing was held on the case.
     '''
 
-    url = f"{broward_clerk_url}/search_cases_filed.json"
+    url = f"{broward_clerk_url}/search_disposition.json"
     params = {
         "auth_key": broward_auth_key,
-        "date_to_use": "filed",
         "date": f"{startDate},{endDate}",
         "court_type_code": f"{courttype}",
-        "case_type_code": f"{casetype}",
+        "page_number": cnt,
+        "disposition_code": "All",
         "case_disposition_code": "closed"
     }
     response = api.get(url, params)
