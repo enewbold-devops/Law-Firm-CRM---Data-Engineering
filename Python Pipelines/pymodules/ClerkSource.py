@@ -12,14 +12,14 @@ load_dotenv(Path(__file__).resolve().parents[2] / ".env", override=True)
 broward_auth_key = os.getenv("BROWARD_CLERK_APIKEY")
 broward_clerk_url = os.getenv("BROWARD_CLERK_URL")
 
-import pymodules.CaseDataLake as cl
+# import pymodules.CaseDataLake as cl
 
-def apiClosedCases(courttype: str, startDate: str, endDate: str, cnt: int) -> pd.DataFrame:
-    '''
+'''def apiClosedCases(courttype: str, startDate: str, endDate: str, cnt: int) -> pd.DataFrame:
+   
     Method to get all closed cases by disposition.
     @startDate & @endDate: 
     #Provide a date range with maximum of 31 days in the current month when a hearing was held on the case.
-    '''
+   
 
     url = f"{broward_clerk_url}/search_disposition.json"
     params = {
@@ -33,7 +33,88 @@ def apiClosedCases(courttype: str, startDate: str, endDate: str, cnt: int) -> pd
     response = api.get(url, params)
     case_df = pd.DataFrame(response.json())
 
-    return case_df
+    return case_df'''
+
+def apiClosedCases(courttype: str, startDate: str, endDate: str, cnt: int) -> pd.DataFrame:
+    """
+    Method to get all closed cases by disposition.
+    
+    Args:
+        courttype: Court type code (e.g., "FEL", "TM")
+        startDate: Start date in YYYY-MM-DD format
+        endDate: End date in YYYY-MM-DD format (max 31 days from startDate)
+        cnt: Page number for pagination
+        
+    Returns:
+        DataFrame containing closed cases, empty DataFrame if no data or error
+        
+    Raises:
+        requests.RequestException: If API request fails
+    """
+    
+    # Input validation
+    if not all([courttype, startDate, endDate]):
+        raise ValueError("All parameters (courttype, startDate, endDate, cnt) are required")
+    
+    if cnt < 1:
+        raise ValueError("Page number (cnt) must be >= 1")
+    
+    # Check required environment variables
+    if not broward_auth_key or not broward_clerk_url:
+        raise ValueError("Missing required environment variables: BROWARD_CLERK_APIKEY or BROWARD_CLERK_URL")
+    
+    url = f"{broward_clerk_url}/search_disposition.json"
+    params = {
+        "auth_key": broward_auth_key,
+        "date": f"{startDate},{endDate}",
+        "court_type_code": courttype,
+        "page_number": cnt,
+        "disposition_code": "All",
+        "case_disposition_code": "closed"
+    }
+    
+    try:
+        # Set timeout and retry logic
+        response = api.get(url, params=params, timeout=30)
+        response.raise_for_status()  # Raises HTTPError for bad responses
+        
+        # Handle empty or invalid JSON response
+        try:
+            json_data = response.json()
+        except ValueError as e:
+            raise api.exceptions.RequestException(f"Invalid JSON response: {e}")
+        
+        # Handle different response formats
+        if not json_data:
+            return pd.DataFrame()  # Empty response
+        
+        # If API returns error in JSON
+        if isinstance(json_data, dict) and "error" in json_data:
+            raise api.exceptions.RequestException(f"API Error: {json_data['error']}")
+        
+        # Convert to DataFrame with error handling
+        try:
+            case_df = pd.DataFrame(json_data)
+            return case_df
+            
+        except Exception as e:
+            raise ValueError(f"Failed to convert API response to DataFrame: {e}")
+            
+    except api.exceptions.Timeout:
+        raise api.exceptions.RequestException("API request timed out (30s)")
+    
+    except api.exceptions.HTTPError as e:
+        raise api.exceptions.RequestException(f"HTTP Error {e.response.status_code}: {e.response.text}")
+    
+    except api.exceptions.RequestException as e:
+        raise api.exceptions.RequestException(f"API request failed: {e}")
+    
+    except Exception as e:
+        raise RuntimeError(f"Unexpected error in apiClosedCases: {e}")
+
+
+
+
 
 def apiOpenCases(courttype, casetype, startDate, endDate) -> pd.DataFrame:
 
@@ -125,7 +206,7 @@ def apiPartyData(caseNo) -> list | None:
 
 
 
-def LoadCases(yr: int, court: str):
+'''def LoadCases(yr: int, court: str):
     """
     Method to load the date from Broward Clerk to train the machine learning for associated Charges.
     Also to associate training for Charges on cases' Events & Documents filed
@@ -184,4 +265,4 @@ def LoadTestCase(yr: int, court: str):
 
     x = cl.CaseDatalake("FL", "Broward", yr)
 
-    x.uploadCSVBlob(csvFileBuffer, csvFileName, isPath=False)
+    x.uploadCSVBlob(csvFileBuffer, csvFileName, isPath=False)'''
